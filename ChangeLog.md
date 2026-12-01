@@ -1,5 +1,12 @@
 # Changelog
 
+## v5.8.0
+
+MCP tools for the packs and hand-written ledger lines, for admins
+
+- Added `credits_pack_save`, `credits_pack_delete`, `credits_balance` and `credits_adjust` (`Mcp\PurchaseCreditsAdminTools`) (30/11/2026)
+- Requires `c975l/core-bundle` ^1.107 for `McpGuard` (30/11/2026)
+
 ## v5.7.3
 
 Markdown lint allows the centred README banner

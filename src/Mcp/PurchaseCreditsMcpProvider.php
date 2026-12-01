@@ -20,7 +20,7 @@ use c975L\PurchaseCreditsBundle\Repository\CreditTransactionRepository;
 use Mcp\Server\Exception\ToolCallException;
 use Symfony\Bundle\SecurityBundle\Security;
 
-// The credits on the site's MCP endpoint, for an account managing them on the back office: the packs, the latest ledger lines and the totals read, nothing granted, taken nor priced by an agent
+// The credits on the site's MCP endpoint, for an account managing them on the back office: the packs, the latest ledger lines and the totals read, the packs priced and a ledger line written by hand joined from PurchaseCreditsAdminTools
 class PurchaseCreditsMcpProvider implements McpToolProviderInterface
 {
     // Ledger lines a list gives at most
@@ -31,6 +31,7 @@ class PurchaseCreditsMcpProvider implements McpToolProviderInterface
         private readonly CreditTransactionRepository $transactionRepository,
         private readonly ConfigServiceInterface $configService,
         private readonly Security $security,
+        private readonly PurchaseCreditsAdminTools $adminTools,
     ) {
     }
 
@@ -43,15 +44,16 @@ class PurchaseCreditsMcpProvider implements McpToolProviderInterface
     // How the credits' tools go together
     public function getMcpInstructions(): string
     {
-        return 'Credits are prepaid: packs are sold at a price in cents, and each account holds the sum of its ledger lines, positive when bought or granted, negative when spent or taken back. These tools only read: credits are granted, taken back and priced by a human, from the back office.';
+        return 'Credits are prepaid: packs are sold at a price in cents, and each account holds the sum of its ledger lines, positive when bought or granted, negative when spent or taken back. Every tool is an administrator\'s: the packs are priced and offered, an account\'s balance read by its email address, and a line written by hand in its ledger, granting or taking credits, the lines already written never changing.';
     }
 
-    // The tools of the credits, none of them writing
+    // The tools of the credits, every one an administrator's
     public function getMcpTools(): iterable
     {
         yield new McpTool('credits_packs', 'Credit packs', 'Every credit pack, on sale or not, in the order the back office sets: credits, price in cents with its currency, VAT rate, whether it is on sale.', $this->packs(...));
         yield new McpTool('credits_transactions', 'Ledger lines', 'The latest ledger lines of every account, the latest first: date, signed amount, description, reference; the account is not named.', $this->transactions(...));
         yield new McpTool('credits_totals', 'Credit totals', 'The credits granted, spent and still held over every account, with the number of ledger lines.', $this->totals(...));
+        yield from $this->adminTools->getMcpTools();
     }
 
     // Every pack, in the order the back office sets, its price in cents of the one currency charged

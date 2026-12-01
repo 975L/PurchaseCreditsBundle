@@ -200,13 +200,17 @@ ConfigBundle and UiBundle expose a long list of contribution points, and not bra
 
 ## MCP tools
 
-The credits bring their tools to the site's MCP endpoint, `/api/mcp`, which c975l/core-bundle serves and opens (see its README, "Opening the site to AI agents"): `Mcp\PurchaseCreditsMcpProvider`, under the `credits` key of the agent tokens, for an account holding `site-role-admin` as on the back office. They only read: credits are granted, taken back and priced by a human.
+The credits bring their tools to the site's MCP endpoint, `/api/mcp`, which c975l/core-bundle serves and opens (see its README, "Opening the site to AI agents"): `Mcp\PurchaseCreditsMcpProvider`, under the `credits` key of the agent tokens, for an account holding `site-role-admin` as on the back office. The packs are priced and offered, an account's balance read by its email address, and a line written by hand in its ledger as the screen's "add" does (`Mcp\PurchaseCreditsAdminTools`, checked with `McpGuard`); the lines already written never change.
 
 | Tool | Does |
 | --- | --- |
 | `credits_packs` | Every pack, on sale or not, in the back office's order: credits, price in cents with `shop-currency`, VAT rate, whether it is on sale |
 | `credits_transactions` | The latest ledger lines of every account, `limit` of them (50 at most), the latest first: date, signed amount, `credit` or `debit`, description, reference; the account is not named |
 | `credits_totals` | The credits granted, spent and still held over every account, with the number of ledger lines |
+| `credits_pack_save` | A pack added, unoffered until said so, or only the `credits`, `price` in cents, `vat`, `position` or `published` given of one changed |
+| `credits_pack_delete` | A pack deleted, the orders that bought it keeping their frozen lines |
+| `credits_balance` | The credits an account holds, found by its `email` |
+| `credits_adjust` | A line written by hand in an account's ledger (`email`, signed `amount`, `description`), credits granted when positive and taken when negative; no `reference`, kept for the purchases |
 
 The ledger lines and totals filter the rehearsal lines as the balance does: counted only while the payments run in test mode.
 
