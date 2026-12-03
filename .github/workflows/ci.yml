@@ -68,7 +68,7 @@ jobs:
               run: composer rector
 
             # Lizard is a Python tool taking its latest release like the PHP ones, as the local one does: pinning one side alone lets the counts drift apart
-            - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+            - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
               with:
                   python-version: '3.12'
 
