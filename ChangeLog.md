@@ -1,5 +1,12 @@
 # Changelog
 
+## v5.8.1
+
+Security policy, CI actions pinned by SHA
+
+- Added `SECURITY.md`, vulnerabilities reported privately through GitHub (03/12/2026)
+- CI actions pinned by SHA, kept up to date by Dependabot (03/12/2026)
+
 ## v5.8.0
 
 MCP tools for the packs and hand-written ledger lines, for admins

@@ -1,0 +1,7 @@
+# Keeps the actions pinned by SHA in the workflows up to date; Composer dependencies stay resolved by the CI's composer update
+version: 2
+updates:
+    - package-ecosystem: github-actions
+      directory: /
+      schedule:
+          interval: monthly
