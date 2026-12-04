@@ -49,8 +49,8 @@ class CreditTransactionRepository extends ServiceEntityRepository
     public function findForUser(UserInterface $user, ?int $limit = null, int $offset = 0): array
     {
         return $this->forUser($user)
-            ->orderBy('t.createdAt', 'DESC')
-            ->addOrderBy('t.id', 'DESC')
+            ->orderBy('t.createdAt', \SortDirection::Descending)
+            ->addOrderBy('t.id', \SortDirection::Descending)
             ->setMaxResults($limit)
             ->setFirstResult($offset)
             ->getQuery()
@@ -79,8 +79,8 @@ class CreditTransactionRepository extends ServiceEntityRepository
     public function findLatest(int $limit): array
     {
         return $this->lines()
-            ->orderBy('t.createdAt', 'DESC')
-            ->addOrderBy('t.id', 'DESC')
+            ->orderBy('t.createdAt', \SortDirection::Descending)
+            ->addOrderBy('t.id', \SortDirection::Descending)
             ->setMaxResults($limit)
             ->getQuery()
             ->getResult()

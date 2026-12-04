@@ -29,8 +29,8 @@ class CreditPackRepository extends ServiceEntityRepository
         return $this->createQueryBuilder('p')
             ->where('p.published = true')
             ->andWhere('p.price > 0')
-            ->orderBy('p.position', 'ASC')
-            ->addOrderBy('p.credits', 'ASC')
+            ->orderBy('p.position', \SortDirection::Ascending)
+            ->addOrderBy('p.credits', \SortDirection::Ascending)
             ->getQuery()
             ->getResult()
         ;
