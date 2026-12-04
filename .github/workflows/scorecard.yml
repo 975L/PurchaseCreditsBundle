@@ -1,0 +1,39 @@
+name: Scorecard
+
+# Weekly and on every push to main: the score follows the repository's settings as much as its code
+on:
+    push:
+        branches: [main]
+    schedule:
+        - cron: '30 5 * * 1'
+    workflow_dispatch:
+
+# Nothing by default, each job asking only what it needs
+permissions: {}
+
+jobs:
+    analysis:
+        runs-on: ubuntu-latest
+
+        # id-token signs the published results the badge reads, security-events sends the findings to the Security tab
+        permissions:
+            contents: read
+            security-events: write
+            id-token: write
+
+        steps:
+            - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+              with:
+                  persist-credentials: false
+
+            - name: Analysis
+              uses: ossf/scorecard-action@23f22cd43608bae7a1f1fa2603d7314dee9538a5 # v2.6.0
+              with:
+                  results_file: results.sarif
+                  results_format: sarif
+                  publish_results: true
+
+            - name: Findings to the Security tab
+              uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
+              with:
+                  sarif_file: results.sarif
