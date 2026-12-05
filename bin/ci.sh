@@ -83,27 +83,20 @@ export TMPDIR="$WORK/tmp"
 mkdir -p "$TMPDIR"
 cd "$WORK/repo"
 
-# QUALITY_TOOLS="vendor/package:version ..." replays the CI with other versions of the tools require-dev pins, as the c975L scripts do to check a release on every bundle before adopting it
-if [ -n "${QUALITY_TOOLS:-}" ]; then
-    echo "→ Outils essayés : $QUALITY_TOOLS"
-    # shellcheck disable=SC2086
-    composer require --dev --no-update --no-interaction --quiet $QUALITY_TOOLS
-fi
-
 echo "→ composer update (Packagist, sans le vendor ni le composer.lock locaux)"
 composer update --no-interaction --no-progress
 
-# Rector and PHPStan come from require-dev, pinned to the versions checked on every bundle. The other quality tools are not dependencies of the bundle: the CI installs them with setup-php, which always takes the latest release, while the development machine keeps whatever was installed the day it was installed, so replaying `composer qa` with the machine's own tools proves nothing. They are installed fresh, through Composer rather than as setup-php's phars (same rules, different packaging), one isolated project per tool so their dependencies never have to agree, and put ahead of everything else in the PATH
-echo "→ Outils qualité, en dernière version comme la CI, Rector et PHPStan aux versions figées"
+# The quality tools are not dependencies of the bundle, PHPStan aside: the CI installs them with setup-php, which always takes the latest release, while the development machine keeps whatever was installed the day it was installed, so replaying `composer qa` with the machine's own tools proves nothing. They are installed fresh, through Composer rather than as setup-php's phars (same rules, different packaging), one isolated project per tool so their dependencies never have to agree, and put ahead of everything else in the PATH
+echo "→ Outils qualité, en dernière version comme la CI"
 TOOLS="$WORK/tools"
-for Package in squizlabs/php_codesniffer friendsofphp/php-cs-fixer; do
+for Package in squizlabs/php_codesniffer friendsofphp/php-cs-fixer rector/rector; do
     Directory="$TOOLS/$(basename "$Package")"
     mkdir -p "$Directory"
     composer --working-dir="$Directory" require "$Package" --no-interaction --no-progress --quiet
     PATH="$Directory/vendor/bin:$PATH"
 done
 
-# Lizard is a Python tool taking its latest release like phpcs and php-cs-fixer above, as the CI and the local one do: pinning one side alone lets the counts drift apart
+# Lizard is a Python tool taking its latest release like the PHP ones above, as the CI and the local one do: pinning one side alone lets the counts drift apart
 python3 -m venv "$TOOLS/lizard"
 "$TOOLS/lizard/bin/pip" install --quiet lizard
 PATH="$TOOLS/lizard/bin:$PATH"

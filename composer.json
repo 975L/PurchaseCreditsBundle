@@ -35,10 +35,9 @@
         "c975l/site-bundle": "The pages the packs block is placed on, and the guided project walking through it"
     },
     "require-dev": {
-        "phpstan/phpstan": "2.4.0",
+        "phpstan/phpstan": "^2.2",
         "phpstan/phpstan-deprecation-rules": "^2.0",
-        "phpunit/phpunit": "^13.2",
-        "rector/rector": "2.9.3"
+        "phpunit/phpunit": "^13.2"
     },
     "minimum-stability": "dev",
     "prefer-stable": true,

@@ -26,12 +26,12 @@ jobs:
         steps:
             - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
-            # pcov measures the coverage, which the development machine does not have; phpcs and php-cs-fixer are installed here rather than in require-dev, so as not to weigh the bundle down with their transitive packages, while Rector and PHPStan come from require-dev, pinned to the versions checked on every c975L bundle, so that a release of either can no longer break the CI of unchanged code
+            # pcov measures the coverage, which the development machine does not have; the quality tools are installed here rather than in require-dev, so as not to weigh the bundle down with 17 transitive packages. PHPStan aside: its deprecation rules can only come through Composer, and they bring it along
             - uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # 2.40.0
               with:
                   php-version: '8.4'
                   coverage: pcov
-                  tools: phpcs, php-cs-fixer
+                  tools: phpcs, php-cs-fixer, rector
 
             # Composer decides where it keeps the downloaded archives; asking it beats hard-coding a path that depends on the runner image
             - name: Répertoire de cache de Composer
