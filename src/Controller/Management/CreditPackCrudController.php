@@ -74,7 +74,7 @@ class CreditPackCrudController extends AbstractCrudController
         yield IntegerField::new('credits', t('label.pack_credits', [], 'purchasecredits'));
 
         yield MoneyField::new('price', t('label.pack_price', [], 'purchasecredits'))
-            ->setCurrency((string) ($this->configService->get('shop-currency') ?: 'EUR'))
+            ->setCurrency(strtoupper((string) ($this->configService->get('shop-currency') ?: 'EUR')))
             ->setStoredAsCents()
         ;
 

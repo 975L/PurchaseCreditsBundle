@@ -1,5 +1,11 @@
 # Changelog
 
+## v5.8.8
+
+Credit pack screen no longer failing on a lower-case currency
+
+- Price field of the credit packs taking the site's currency in upper case (17/12/2026)
+
 ## v5.8.7
 
 EasyAdmin 5.11 required
