@@ -1,5 +1,14 @@
 # Changelog
 
+## v5.8.9
+
+Guided projects and shared code moved onto CoreBundle's bases
+
+- Moved the guided projects onto CoreBundle's `AbstractGuidedProjectProvider` (19/12/2026)
+- Added a test on the narrations of the guided projects (19/12/2026)
+- Moved the block form onto CoreBundle's `AbstractBlockType` (19/12/2026)
+- Required `c975l/core-bundle` ^1.123 (19/12/2026)
+
 ## v5.8.8
 
 Credit pack screen no longer failing on a lower-case currency

@@ -91,7 +91,7 @@ Add PurchaseCreditsBundle on top of the shared [CoreBundle](https://github.com/9
 ## Requirements
 
 - PHP >= 8.4, Symfony 8
-- [c975L/CoreBundle](https://github.com/975L/CoreBundle) ^1.96 — ConfigBundle and UiBundle in one package: user accounts, the dashboard, the blocks
+- [c975L/CoreBundle](https://github.com/975L/CoreBundle) ^1.123 — ConfigBundle and UiBundle in one package: user accounts, the dashboard, the blocks
 - [c975L/PaymentBundle](https://github.com/975L/PaymentBundle) — owns the Basket/checkout engine, installed and configured (payment provider keys, `shop-currency`)
 
 ---

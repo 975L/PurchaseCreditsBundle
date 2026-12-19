@@ -111,8 +111,33 @@ class TranslationDomainTest extends TestCase
         }
 
         // A form type and the menu provider name their labels as plain array values, resolved in the domain the class itself names
-        if (str_contains($contents, "'translation_domain' => 'purchasecredits'")) {
+        if (preg_match("/(?:'translation_domain' =>|TRANSLATION_DOMAIN =) 'purchasecredits'/", $contents)) {
             $keys = array_merge($keys, $this->declaredLabelKeys($contents), $this->traitLabelKeys($contents));
+        }
+
+        $keys = array_merge($keys, $this->guidedProjectKeys($contents));
+
+        return $keys;
+    }
+
+    // A guided project names its keys once for all of them, ConfigBundle's AbstractGuidedProjectProvider deriving the label and the description of the project and of each step
+    /** @return list<string> */
+    private function guidedProjectKeys(string $contents): array
+    {
+        $keys = [];
+        $parts = preg_split("/self::project\\('([a-z_]+)'/", $contents, -1, PREG_SPLIT_DELIM_CAPTURE);
+
+        for ($i = 1; $i < \count($parts); $i += 2) {
+            array_push($keys, 'label.guided_project_' . $parts[$i], 'description.guided_project_' . $parts[$i]);
+            preg_match_all("/\\['key' => '([a-z_]+)'(.*)/", $parts[$i + 1], $steps, PREG_SET_ORDER);
+
+            foreach ($steps as [, $step, $rest]) {
+                $keys[] = 'label.guided_step_' . $parts[$i] . '_' . $step;
+
+                if (!str_contains($rest, "'description' => null")) {
+                    $keys[] = 'description.guided_step_' . $parts[$i] . '_' . $step;
+                }
+            }
         }
 
         return $keys;

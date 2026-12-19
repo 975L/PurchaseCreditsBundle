@@ -10,20 +10,21 @@
 
 namespace c975L\PurchaseCreditsBundle\Form\Block;
 
+use c975L\UiBundle\Form\Block\AbstractBlockType;
 use c975L\UiBundle\Form\Block\HasAnchorFieldTrait;
 use c975L\UiBundle\Form\Block\HasBackgroundFieldTrait;
 use c975L\UiBundle\Form\TrixEditorType;
 use c975L\UiBundle\Service\BlockAnchorSlugger;
-use Symfony\Component\Form\AbstractType;
 use Symfony\Component\Form\Extension\Core\Type\TextType;
 use Symfony\Component\Form\FormBuilderInterface;
-use Symfony\Component\OptionsResolver\OptionsResolver;
 
 // The data sub-form of the "purchasecredits_packs" kind: only the head of the section, the packs being read live at render time (see CreditsExtension)
-class PacksBlockType extends AbstractType
+class PacksBlockType extends AbstractBlockType
 {
     use HasAnchorFieldTrait;
     use HasBackgroundFieldTrait;
+
+    protected const string TRANSLATION_DOMAIN = 'purchasecredits';
 
     public function __construct(
         private readonly BlockAnchorSlugger $anchorSlugger,
@@ -46,14 +47,5 @@ class PacksBlockType extends AbstractType
         ;
 
         $this->addBackgroundField($builder);
-    }
-
-    // BlockType translates the embedded form in the "ui" domain, hence this bundle's own
-    public function configureOptions(OptionsResolver $resolver): void
-    {
-        $resolver->setDefaults([
-            'data_class' => null,
-            'translation_domain' => 'purchasecredits',
-        ]);
     }
 }
