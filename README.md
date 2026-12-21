@@ -16,8 +16,6 @@
 
 ▶ [Watch the film](https://youtu.be/Yn3xPfxzH94) · [PurchaseCreditsBundle's page](https://bundles.975l.com/en/pages/purchasecredits-bundle)
 
-> **BUNDLE UNDER DEVELOPMENT — USE AT YOUR OWN RISK**
-
 > **TL;DR** — PurchaseCreditsBundle sells packs of prepaid credits through PaymentBundle's basket and keeps each member's balance as a ledger of movements. What a credit buys is up to your site. It rests on CoreBundle and PaymentBundle: install it with Composer and run the migrations.
 
 ## What you get

@@ -1,5 +1,12 @@
 # Changelog
 
+## v5.8.10
+
+Under development warning and Composer stability settings removed
+
+- Removed the README's "bundle under development" warning (21/12/2026)
+- Removed `minimum-stability: dev` and `prefer-stable` from `composer.json`, every dependency resolving to a stable release (21/12/2026)
+
 ## v5.8.9
 
 Guided projects and shared code moved onto CoreBundle's bases
