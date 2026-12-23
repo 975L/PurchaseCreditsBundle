@@ -168,6 +168,8 @@ The ledger is the only truth: never store a balance beside it. A line is never e
 | `purchasecredits_packs()` | the published packs, in the back office order |
 | `purchasecredits_balance()` | the signed-in user's balance, `null` for a visitor |
 
+Prices go through PaymentBundle's `payment_short_price` filter, which leaves out decimals that are zeros ("5 €", yet "22,50 €").
+
 The block is never cached: the balance shown next to the packs belongs to whoever reads the page. Override `templates/bundles/c975LPurchaseCreditsBundle/blocks/Packs.html.twig` in the app to change its markup — or extend it and fill its empty `packs_intro`, `pack_class`, `pack_top` and `pack_extra` blocks to say what a pack buys on the site (each pack is UiBundle's pricing card: ` card--featured` in `pack_class` and a `card-ribbon` badge in `pack_top` put a pack forward).
 
 ---

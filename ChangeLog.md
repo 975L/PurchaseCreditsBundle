@@ -1,5 +1,12 @@
 # Changelog
 
+## v5.8.11
+
+Pack prices without their zeros
+
+- Prices of the packs and of a credit written without their decimals when they are zeros, "5 €" yet "22,50 €" (23/12/2026)
+- Required `c975l/payment-bundle` ^6.39.5 (23/12/2026)
+
 ## v5.8.10
 
 Under development warning and Composer stability settings removed

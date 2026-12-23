@@ -36,10 +36,10 @@
                             <div class="card-body">
                                 {% block pack_top %}{% endblock %}
                                 <h3 class="card-title">{{ packTitle }}</h3>
-                                <p class="price price--standalone">{{ (pack.price / 100)|format_currency(currency) }}</p>
+                                <p class="price price--standalone">{{ pack.price|payment_short_price(currency) }}</p>
                                 {# The price of one credit, what a buyer compares the packs on #}
                                 {% if pack.credits > 1 %}
-                                    <p class="text-muted">{{ 'label.unit_price'|trans({'%price%': (pack.price / pack.credits / 100)|format_currency(currency)}, 'purchasecredits') }}</p>
+                                    <p class="text-muted">{{ 'label.unit_price'|trans({'%price%': (pack.price / pack.credits)|round|payment_short_price(currency)}, 'purchasecredits') }}</p>
                                 {% endif %}
                                 {% if discount > 0 %}
                                     <p><span class="badge badge-primary">{{ 'label.discount'|trans({'%discount%': discount}, 'purchasecredits') }}</span></p>
