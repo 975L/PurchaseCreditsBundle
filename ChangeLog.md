@@ -1,5 +1,11 @@
 # Changelog
 
+## v5.8.12
+
+Contact address of the 975L Community
+
+- Contact address of the 975L Community author given in `composer.json` (25/12/2026)
+
 ## v5.8.11
 
 Pack prices without their zeros
