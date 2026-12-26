@@ -80,9 +80,10 @@ jobs:
             - name: Tests
               run: composer test -- --coverage-clover clover.xml
 
-            # Without the secret, the upload is skipped rather than failing the CI
+            # Without the secret the upload is skipped, and an outage of Codacy does not fail the CI
             - name: Couverture vers Codacy
               if: env.CODACY_PROJECT_TOKEN != ''
+              continue-on-error: true
               uses: codacy/codacy-coverage-reporter-action@89d6c85cfafaec52c72b6c5e8b2878d33104c699 # v1.3.0
               with:
                   project-token: ${{ env.CODACY_PROJECT_TOKEN }}
