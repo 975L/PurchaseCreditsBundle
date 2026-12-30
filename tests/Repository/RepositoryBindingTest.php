@@ -14,7 +14,7 @@ use Doctrine\Bundle\DoctrineBundle\Repository\ServiceEntityRepository;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-// Each repository is one copy-paste away from the other: one naming the other's entity in its parent constructor reads and writes the wrong table - the ledger summed over the packs - which nothing else here would catch
+// Repositories are near copies, so a wrong entity in a parent constructor would read the wrong table unnoticed
 class RepositoryBindingTest extends TestCase
 {
     /** @return iterable<string, array{string, string}> */

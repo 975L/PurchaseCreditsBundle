@@ -18,7 +18,7 @@ use EasyCorp\Bundle\EasyAdminBundle\Config\Action;
 use EasyCorp\Bundle\EasyAdminBundle\Router\AdminUrlGeneratorInterface;
 use Symfony\Component\DependencyInjection\Attribute\Autowire;
 
-// This bundle's guided projects, running the 10000 block GuidedProjectProviderInterface reserves them. Only the opening step of each carries an url: from there the parcours walks the screen the user has been sent to, highlighting the button or the field they are meant to use next
+// Guided projects in the 10000 block reserved by GuidedProjectProviderInterface, only the first step carrying a url
 class PurchaseCreditsGuidedProjectProvider extends AbstractGuidedProjectProvider
 {
     protected const string TRANSLATION_DOMAIN = 'purchasecredits';

@@ -1,4 +1,4 @@
-{# Adapter for the dynamic Block system - the packs and the balance are read live (see CreditsExtension), the block only storing its head, each pack drawn as UiBundle's pricing card. The "packs_intro", "pack_class", "pack_top" and "pack_extra" blocks are empty hooks a site fills by extending this template, to say what a pack buys there - " card--featured" and a ".card-ribbon" for the pack it puts forward #}
+{# Block adapter for live packs and balance (CreditsExtension), pricing cards with empty hooks for sites to extend #}
 {% set packs = purchasecredits_packs() %}
 {% if packs is not empty %}
     {% set balance = purchasecredits_balance() %}

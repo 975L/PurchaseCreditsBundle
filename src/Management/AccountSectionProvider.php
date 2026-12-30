@@ -15,7 +15,7 @@ use c975L\ConfigBundle\Contract\UserInterface;
 use c975L\PurchaseCreditsBundle\Repository\CreditTransactionRepository;
 use c975L\PurchaseCreditsBundle\Service\CreditServiceInterface;
 
-// The member's balance on their own page (see ConfigBundle's AccountController), with the packs on sale to top it up there and then - the bundle has no page of its own to link to, its packs living on whatever page the site placed the block
+// Member balance on the account page with packs to top up, the bundle having no page of its own
 class AccountSectionProvider implements AccountSectionProviderInterface
 {
     // The movements the section shows, one more read to know whether the history page has more

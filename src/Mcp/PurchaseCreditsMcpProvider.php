@@ -20,7 +20,7 @@ use c975L\PurchaseCreditsBundle\Repository\CreditTransactionRepository;
 use Mcp\Server\Exception\ToolCallException;
 use Symfony\Bundle\SecurityBundle\Security;
 
-// The credits on the site's MCP endpoint, for an account managing them on the back office: the packs, the latest ledger lines and the totals read, the packs priced and a ledger line written by hand joined from PurchaseCreditsAdminTools
+// Credits on MCP for back office managers: packs, ledger and totals, writes joined from PurchaseCreditsAdminTools
 class PurchaseCreditsMcpProvider implements McpToolProviderInterface
 {
     // Ledger lines a list gives at most

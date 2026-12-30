@@ -1,6 +1,11 @@
 #!/usr/bin/env bash
+# (c) 2026: 975L <contact@975l.com>
+# (c) 2026: Laurent Marquet <laurent.marquet@laposte.net>
+#
+# This source file is subject to the MIT license that is bundled
+# with this source code in the file LICENSE.
 
-# Replays the CI locally, but on fresh dependencies: the development machine's vendor stays at the versions of its composer.lock, which can lag behind Packagist. This script works on a clean copy, where `composer update` only sees the published versions - exactly what GitHub sees. Every c975L bundle carries this file byte for byte: change it in all of them at once.
+# Replays the CI on a clean copy with the latest published dependencies, as GitHub does; this file is identical in every bundle
 
 set -euo pipefail
 
@@ -37,7 +42,7 @@ CopyRepository() {
         "$ROOT/" "$1/"
 }
 
-# Runs the tests of one other PHP version in its own copy, resolving its own dependencies since a lock made on one version may not install on another; phpunit is called directly, its shebang would otherwise pick the machine's default PHP; a lower priority leaves the CPU to `composer qa`, whose Rector workers fail under load with a false syntax error
+# Runs the tests of another PHP version in its own copy and dependencies, calling phpunit directly for its PHP, at low priority to spare `composer qa`
 TestVersion() {
     local Version=$1 Directory="$WORK/php$1"
     renice -n 10 "$BASHPID" > /dev/null
@@ -58,7 +63,7 @@ ToolVersion() {
     "$(Tool "$1")" --version | grep -oE '[0-9]+\.[0-9]+\.[0-9]+' | head -1
 }
 
-# rector.php caches in .rector.cache, inside the repository: that cache is left out of the copy, so this replay starts from the cold cache the CI always has; a private TMPDIR per run isolates whatever else writes there, and goes away with $WORK
+# Leaves .rector.cache out of the copy to start cold like the CI, with a private TMPDIR removed along with $WORK
 echo "→ Copie du dépôt vers $WORK"
 CopyRepository "$WORK/repo"
 
@@ -86,7 +91,7 @@ cd "$WORK/repo"
 echo "→ composer update (Packagist, sans le vendor ni le composer.lock locaux)"
 composer update --no-interaction --no-progress
 
-# The quality tools are not dependencies of the bundle, PHPStan aside: the CI installs them with setup-php, which always takes the latest release, while the development machine keeps whatever was installed the day it was installed, so replaying `composer qa` with the machine's own tools proves nothing. They are installed fresh, through Composer rather than as setup-php's phars (same rules, different packaging), one isolated project per tool so their dependencies never have to agree, and put ahead of everything else in the PATH
+# Installs the latest quality tools as the CI does, one isolated Composer project each, ahead of the machine's own in the PATH
 echo "→ Outils qualité, en dernière version comme la CI"
 TOOLS="$WORK/tools"
 for Package in squizlabs/php_codesniffer friendsofphp/php-cs-fixer rector/rector; do

@@ -54,7 +54,7 @@ class CreditService implements CreditServiceInterface
         return $this->write($this->transaction($user, -$amount, $description, $reference, $testMode));
     }
 
-    // Takes credits from a user, the user's row being locked and the balance read by a locking read while the line is written, so two spendings at once cannot both pass on the same credits, even inside a transaction the caller opened earlier
+    // Spends credits under user row lock and locking balance read, so concurrent spendings cannot use the same credits
     public function spend(UserInterface $user, int $amount, string $description, ?string $reference = null): CreditTransaction
     {
         if ($amount <= 0) {

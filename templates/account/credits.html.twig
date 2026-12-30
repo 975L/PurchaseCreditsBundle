@@ -1,4 +1,4 @@
-{# The whole credit history, a page at a time (see AccountCreditsController), on the same layouts and page sections as the account page it comes from. "currentPage" and not "page": SiteBundle's layout reads a "page" as the Page entity it renders #}
+{# Paginated credit history on account layouts, using "currentPage" since SiteBundle reads "page" as a Page entity #}
 {% extends ['layout.html.twig', '@c975LSite/layout.html.twig', '@c975LUi/layout.html.twig'] %}
 
 {% set title = 'label.my_credits'|trans({}, 'purchasecredits') %}

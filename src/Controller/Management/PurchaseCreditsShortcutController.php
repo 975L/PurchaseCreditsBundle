@@ -32,7 +32,7 @@ class PurchaseCreditsShortcutController extends AbstractController
     ) {
     }
 
-    // Flips the 'purchasecredits-test-mode' config value, which the packs block reads - credits sold on a site being set up, or on a showcase, say so above the packs whether or not the payments are in test too
+    // Toggles 'purchasecredits-test-mode', so the packs block announces test credits even when payments are not in test
     #[AdminRoute(
         path: '/purchasecredits/test-mode-toggle',
         name: 'purchasecredits_test_mode_toggle',

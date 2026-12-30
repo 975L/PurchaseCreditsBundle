@@ -12,19 +12,19 @@ use Rector\Config\RectorConfig;
 use Rector\Php80\Rector\ClassMethod\AddParamBasedOnParentClassMethodRector;
 use Rector\Php82\Rector\Class_\ReadOnlyClassRector;
 
-// The same sets a site gets from SymfonyMigrate.sh, so the bundle and the applications installing it are modernised by the same rules. withPhpSets() and withComposerBased() read their targets from composer.json, so no PHP or Symfony version is named here
+// Same rule sets as SymfonyMigrate.sh, PHP and Symfony targets read from composer.json
 return RectorConfig::configure()
     ->withPaths([
         __DIR__ . '/src',
         __DIR__ . '/tests',
     ])
     ->withPhpSets()
-    // The cache lives in the repository rather than in sys_get_temp_dir(), one directory shared by every repository on the machine: a run here no longer competes with, nor empties, the cache of the other repositories. bin/ci.sh keeps its cold cache by leaving this directory out of the copy
+    // Cache kept in the repository, so runs in other repositories neither compete with it nor empty it; bin/ci.sh leaves it out of its copy
     ->withCache(cacheDirectory: __DIR__ . '/.rector.cache')
     ->withComposerBased(symfony: true, doctrine: true)
-    // Symfony, Doctrine and Sensio annotations turned into attributes: withComposerBased() only brings the version upgrades, and without this set a @Route or an @Assert left in a docblock is a mere comment Symfony 8 ignores
+    // Turns annotations into attributes, since without this set a leftover @Route or @Assert is a mere comment to Symfony 8
     ->withAttributesSets(symfony: true, doctrine: true, sensiolabs: true)
-    // Two rules are dropped rather than followed: a readonly class can only be extended by another readonly one, which closes the door these bundles are built to leave open - a site overriding a service would have to make its own readonly too, and could then no longer hold state of its own; and copying a parent's parameters after a variadic $args does not compile, while that variadic is deliberate in the CrudControllers, where it absorbs EasyAdmin's signature changes without the bundle having to follow them
+    // Drops two rules that would block overriding readonly services or break compilation after a variadic $args kept in CrudControllers
     ->withSkip([
         AddParamBasedOnParentClassMethodRector::class,
         ReadOnlyClassRector::class,

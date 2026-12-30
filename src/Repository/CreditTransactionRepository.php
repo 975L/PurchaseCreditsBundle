@@ -35,7 +35,7 @@ class CreditTransactionRepository extends ServiceEntityRepository
         return (int) $this->sumQuery($user)->getSingleScalarResult();
     }
 
-    // The same sum, read as a locking read of the lines (SELECT ... FOR UPDATE), so it sees what a concurrent spending committed even inside a transaction the caller opened earlier - to be run inside a transaction
+    // Same sum read with SELECT ... FOR UPDATE to see concurrent spending, must run inside a transaction
     public function sumForUserLocked(UserInterface $user): int
     {
         return (int) $this->sumQuery($user)

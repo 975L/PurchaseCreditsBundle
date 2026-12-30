@@ -87,7 +87,7 @@ class CreditTransactionCrudController extends AbstractCrudController
     {
         yield DateTimeField::new('createdAt', t('label.transaction_date', [], 'purchasecredits'))->hideOnForm();
 
-        // Named by its identifier (the application's User entity owes the bundle no __toString(), only what c975L's UserInterface guarantees), and searched as typed rather than every account loaded into the list
+        // Named by identifier since the app User needs no __toString(), and searched as typed without loading every account
         yield AssociationField::new('user', t('label.transaction_user', [], 'purchasecredits'))
             ->setFormTypeOption('choice_label', 'userIdentifier')
             ->autocomplete(callback: static fn (UserInterface $user): string => $user->getUserIdentifier())

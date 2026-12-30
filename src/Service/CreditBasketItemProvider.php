@@ -24,7 +24,7 @@ use c975L\PurchaseCreditsBundle\Repository\CreditTransactionRepository;
 use Symfony\Bundle\SecurityBundle\Security;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// Plugs the credit packs into PaymentBundle's basket and checkout (see BasketItemProviderInterface). Credits land on an account: a visitor fills the basket freely and is asked to sign in at the checkout (see AccountBasketItemProviderInterface), and a refund takes them back (see RefundableBasketItemProviderInterface)
+// Plugs credit packs into PaymentBundle checkout, sign-in asked at checkout and refunds taking credits back
 class CreditBasketItemProvider implements BasketItemProviderInterface, AccountBasketItemProviderInterface, RefundableBasketItemProviderInterface
 {
     public const string KIND = 'purchasecredits';
