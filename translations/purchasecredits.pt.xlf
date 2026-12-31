@@ -1,0 +1,379 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="pt" datatype="plaintext" original="purchasecredits.en.xlf">
+        <body>
+            <trans-unit id="SGjQJ6l">
+                <source>description.guided_project_purchasecredits_block</source>
+                <target>Coloque o bloco dos pacotes numa página: é aí que os visitantes os veem e os compram.</target>
+            </trans-unit>
+            <trans-unit id="E5ZDi8B">
+                <source>description.guided_project_purchasecredits_gift</source>
+                <target>Adicione à mão uma linha ao livro-razão de uma conta: uma oferta, um gesto, uma correção.</target>
+            </trans-unit>
+            <trans-unit id="owJnUNH">
+                <source>description.guided_project_purchasecredits_pack</source>
+                <target>Crie o pacote que os visitantes poderão comprar: um número de créditos e o seu preço.</target>
+            </trans-unit>
+            <trans-unit id="pYN8_ha">
+                <source>description.guided_step_purchasecredits_block_add</source>
+                <target>Adicione um bloco à página, no local onde os pacotes devem aparecer.</target>
+            </trans-unit>
+            <trans-unit id="VW2FYkI">
+                <source>description.guided_step_purchasecredits_block_edit</source>
+                <target>Escolha a página que apresentará os pacotes. O botão destacado é o da primeira linha: clique no da sua página.</target>
+            </trans-unit>
+            <trans-unit id="Fpag5s8">
+                <source>description.guided_step_purchasecredits_block_kind</source>
+                <target>Na lista dos tipos, escolha Pacotes de créditos. Os pacotes publicados aparecem lá por si, pela ordem da sua posição.</target>
+            </trans-unit>
+            <trans-unit id="lZ8m2Ni">
+                <source>description.guided_step_purchasecredits_block_open</source>
+                <target>O bloco dos pacotes coloca-se no ecrã de edição de uma página.</target>
+            </trans-unit>
+            <trans-unit id="VHYnK4N">
+                <source>description.guided_step_purchasecredits_block_save</source>
+                <target>Guarde: os pacotes aparecem na página, cada um com o seu botão de compra.</target>
+            </trans-unit>
+            <trans-unit id="VIvla8o">
+                <source>description.guided_step_purchasecredits_gift_amount</source>
+                <target>Positivo para oferecer, negativo para retirar.</target>
+            </trans-unit>
+            <trans-unit id="lnRnE4x">
+                <source>description.guided_step_purchasecredits_gift_description</source>
+                <target>O motivo, tal como a conta o lerá no seu histórico.</target>
+            </trans-unit>
+            <trans-unit id="5k3rqz1">
+                <source>description.guided_step_purchasecredits_gift_done</source>
+                <target>Guarde. Uma linha já não se altera: um erro corrige-se com a linha inversa.</target>
+            </trans-unit>
+            <trans-unit id="kVmy8kU">
+                <source>description.guided_step_purchasecredits_gift_new</source>
+                <target>Clique no botão de criação.</target>
+            </trans-unit>
+            <trans-unit id="TS0rwyQ">
+                <source>description.guided_step_purchasecredits_gift_open</source>
+                <target>O livro-razão: cada movimento de créditos, conta a conta.</target>
+            </trans-unit>
+            <trans-unit id="4gpgxZm">
+                <source>description.guided_step_purchasecredits_gift_user</source>
+                <target>A conta que recebe ou perde os créditos.</target>
+            </trans-unit>
+            <trans-unit id="rhKuF5V">
+                <source>description.guided_step_purchasecredits_pack_credits</source>
+                <target>O número de créditos que o pacote traz.</target>
+            </trans-unit>
+            <trans-unit id="t1cpZuZ">
+                <source>description.guided_step_purchasecredits_pack_done</source>
+                <target>Guarde: o pacote fica à venda em todas as páginas que tenham o bloco dos pacotes.</target>
+            </trans-unit>
+            <trans-unit id="JIu0UPJ">
+                <source>description.guided_step_purchasecredits_pack_new</source>
+                <target>Clique no botão de criação.</target>
+            </trans-unit>
+            <trans-unit id=".xeAG0e">
+                <source>description.guided_step_purchasecredits_pack_open</source>
+                <target>Esta lista reúne os pacotes de créditos propostos aos visitantes.</target>
+            </trans-unit>
+            <trans-unit id="7Lo38OR">
+                <source>description.guided_step_purchasecredits_pack_price</source>
+                <target>O preço pago por estes créditos, IVA incluído.</target>
+            </trans-unit>
+            <trans-unit id="FIrLIhh">
+                <source>description.guided_step_purchasecredits_pack_published</source>
+                <target>Assinale para que o pacote apareça no bloco dos pacotes.</target>
+            </trans-unit>
+            <trans-unit id="apPBW22">
+                <source>flash.purchasecredits_test_mode_disabled</source>
+                <target>Os créditos saíram do modo de teste: a faixa por cima dos pacotes desapareceu.</target>
+            </trans-unit>
+            <trans-unit id="pTzBwwU">
+                <source>flash.purchasecredits_test_mode_enabled</source>
+                <target>Os créditos estão em modo de teste: uma faixa por cima dos pacotes avisa que nada é realmente vendido.</target>
+            </trans-unit>
+            <trans-unit id="67tP88.">
+                <source>help.transaction_amount</source>
+                <target>Positivo para oferecer créditos, negativo para os retirar. Uma linha nunca se altera: um erro corrige-se com a linha inversa.</target>
+            </trans-unit>
+            <trans-unit id="Cw5ufCW">
+                <source>label.account_not_found</source>
+                <target>A conta desta encomenda já não existe: os créditos não têm para onde ir.</target>
+            </trans-unit>
+            <trans-unit id="PmT6SQr">
+                <source>label.anchor</source>
+                <target>Âncora</target>
+            </trans-unit>
+            <trans-unit id="ufovuez">
+                <source>label.anchor_help</source>
+                <target>Identificador curto para ligar o menu a esta secção (ex. "credits"). Vazio = deduzido do título.</target>
+            </trans-unit>
+            <trans-unit id="vYeCKAw">
+                <source>label.back_to_account</source>
+                <target>Voltar à minha conta</target>
+            </trans-unit>
+            <trans-unit id="T8.rAB6">
+                <source>label.balance</source>
+                <target>]-Inf,0]Já não tem créditos|{1}Tem 1 crédito|]1,Inf[Tem %count% créditos</target>
+            </trans-unit>
+            <trans-unit id="diEBoLH">
+                <source>label.block_content</source>
+                <target>Introdução</target>
+            </trans-unit>
+            <trans-unit id="uj2tosz">
+                <source>label.block_packs</source>
+                <target>Pacotes de créditos</target>
+            </trans-unit>
+            <trans-unit id="vwTRDK9">
+                <source>label.block_packs_description</source>
+                <target>Os pacotes de créditos à venda, com o saldo do visitante com sessão iniciada.</target>
+            </trans-unit>
+            <trans-unit id="t9d9.Qz">
+                <source>label.block_title</source>
+                <target>Título</target>
+            </trans-unit>
+            <trans-unit id="MJfK172">
+                <source>label.buy</source>
+                <target>Comprar</target>
+            </trans-unit>
+            <trans-unit id="u716djj">
+                <source>label.buy_credits</source>
+                <target>Comprar créditos</target>
+            </trans-unit>
+            <trans-unit id="_.MKMcC">
+                <source>label.category_purchasecredits</source>
+                <target>Créditos</target>
+            </trans-unit>
+            <trans-unit id="efSspGE">
+                <source>label.credits</source>
+                <target>Créditos</target>
+            </trans-unit>
+            <trans-unit id="SEjSKCY">
+                <source>label.discount</source>
+                <target>−%discount%%</target>
+            </trans-unit>
+            <trans-unit id="nPbgd2u">
+                <source>label.guided_project_purchasecredits_block</source>
+                <target>Mostrar os pacotes numa página</target>
+            </trans-unit>
+            <trans-unit id="0UCLfFW">
+                <source>label.guided_project_purchasecredits_gift</source>
+                <target>Oferecer ou retirar créditos</target>
+            </trans-unit>
+            <trans-unit id="LOJdWeu">
+                <source>label.guided_project_purchasecredits_pack</source>
+                <target>Pôr um pacote de créditos à venda</target>
+            </trans-unit>
+            <trans-unit id="kVWB1HR">
+                <source>label.guided_step_purchasecredits_block_add</source>
+                <target>Adicionar um bloco</target>
+            </trans-unit>
+            <trans-unit id="o0g4GLI">
+                <source>label.guided_step_purchasecredits_block_edit</source>
+                <target>Editar uma página</target>
+            </trans-unit>
+            <trans-unit id="gCNd9Kn">
+                <source>label.guided_step_purchasecredits_block_kind</source>
+                <target>Escolher Pacotes de créditos</target>
+            </trans-unit>
+            <trans-unit id="lz2ZwCv">
+                <source>label.guided_step_purchasecredits_block_open</source>
+                <target>Abrir as páginas</target>
+            </trans-unit>
+            <trans-unit id="WBhvvhZ">
+                <source>label.guided_step_purchasecredits_block_save</source>
+                <target>Guardar</target>
+            </trans-unit>
+            <trans-unit id="q0sQHPP">
+                <source>label.guided_step_purchasecredits_gift_amount</source>
+                <target>Créditos</target>
+            </trans-unit>
+            <trans-unit id="cB7i6Tu">
+                <source>label.guided_step_purchasecredits_gift_description</source>
+                <target>Descrição</target>
+            </trans-unit>
+            <trans-unit id="bo7fUht">
+                <source>label.guided_step_purchasecredits_gift_done</source>
+                <target>Guardar</target>
+            </trans-unit>
+            <trans-unit id="ed9SCs3">
+                <source>label.guided_step_purchasecredits_gift_new</source>
+                <target>Nova linha</target>
+            </trans-unit>
+            <trans-unit id="ZN7X0vf">
+                <source>label.guided_step_purchasecredits_gift_open</source>
+                <target>As transações</target>
+            </trans-unit>
+            <trans-unit id="J5gM9Fp">
+                <source>label.guided_step_purchasecredits_gift_user</source>
+                <target>Conta</target>
+            </trans-unit>
+            <trans-unit id="rXlF5Zs">
+                <source>label.guided_step_purchasecredits_pack_credits</source>
+                <target>Créditos</target>
+            </trans-unit>
+            <trans-unit id="JhNyF6q">
+                <source>label.guided_step_purchasecredits_pack_done</source>
+                <target>Guardar</target>
+            </trans-unit>
+            <trans-unit id="9XHwIDb">
+                <source>label.guided_step_purchasecredits_pack_new</source>
+                <target>Novo pacote</target>
+            </trans-unit>
+            <trans-unit id="skv4oH_">
+                <source>label.guided_step_purchasecredits_pack_open</source>
+                <target>Os pacotes</target>
+            </trans-unit>
+            <trans-unit id="RYcX0JY">
+                <source>label.guided_step_purchasecredits_pack_price</source>
+                <target>Preço</target>
+            </trans-unit>
+            <trans-unit id="UtzNRfL">
+                <source>label.guided_step_purchasecredits_pack_published</source>
+                <target>À venda</target>
+            </trans-unit>
+            <trans-unit id="8NW7Cas">
+                <source>label.info_packs</source>
+                <target>Os pacotes de créditos que os visitantes podem comprar, e os seus preços.</target>
+            </trans-unit>
+            <trans-unit id="UMtV5ro">
+                <source>label.info_transactions</source>
+                <target>Todos os movimentos de créditos, conta a conta: compras, ofertas e gastos.</target>
+            </trans-unit>
+            <trans-unit id="nfrb2xS">
+                <source>label.my_credits</source>
+                <target>Os meus créditos</target>
+            </trans-unit>
+            <trans-unit id="J_Qb4yB">
+                <source>label.pack</source>
+                <target>Pacote de créditos</target>
+            </trans-unit>
+            <trans-unit id="u9sqlFG">
+                <source>label.pack_credits</source>
+                <target>Créditos</target>
+            </trans-unit>
+            <trans-unit id="wSlwXd.">
+                <source>label.pack_position</source>
+                <target>Posição</target>
+            </trans-unit>
+            <trans-unit id="I_nHMR9">
+                <source>label.pack_price</source>
+                <target>Preço</target>
+            </trans-unit>
+            <trans-unit id="U1W5bAc">
+                <source>label.pack_published</source>
+                <target>À venda</target>
+            </trans-unit>
+            <trans-unit id="iCgDwAT">
+                <source>label.pack_title</source>
+                <target>{1}1 crédito|]1,Inf[%count% créditos</target>
+            </trans-unit>
+            <trans-unit id="mmHVtPO">
+                <source>label.pack_unavailable</source>
+                <target>Este pacote de créditos já não está à venda.</target>
+            </trans-unit>
+            <trans-unit id="92r2SN3">
+                <source>label.pack_vat</source>
+                <target>IVA (%)</target>
+            </trans-unit>
+            <trans-unit id="loOAxBg">
+                <source>label.packs</source>
+                <target>Pacotes de créditos</target>
+            </trans-unit>
+            <trans-unit id="gBPxkDe">
+                <source>label.page_next</source>
+                <target>Seguinte</target>
+            </trans-unit>
+            <trans-unit id="xEixJVa">
+                <source>label.page_of</source>
+                <target>Página %page% de %pages%</target>
+            </trans-unit>
+            <trans-unit id="R3d84x6">
+                <source>label.page_previous</source>
+                <target>Anterior</target>
+            </trans-unit>
+            <trans-unit id="5icF3x9">
+                <source>label.purchasecredits_test_mode_disable</source>
+                <target>Desativar o modo de teste dos créditos</target>
+            </trans-unit>
+            <trans-unit id="PaltlE_">
+                <source>label.purchasecredits_test_mode_enable</source>
+                <target>Ativar o modo de teste dos créditos</target>
+            </trans-unit>
+            <trans-unit id="LqQIe5o">
+                <source>label.section_background</source>
+                <target>Fundo da secção</target>
+            </trans-unit>
+            <trans-unit id="S3aOJc1">
+                <source>label.section_background_dark</source>
+                <target>Escuro</target>
+            </trans-unit>
+            <trans-unit id="dG59CiC">
+                <source>label.section_background_help</source>
+                <target>Pinta a secção com uma cor lisa a toda a largura - os textos, filetes e botões que contém invertem-se automaticamente para continuarem legíveis.</target>
+            </trans-unit>
+            <trans-unit id="gxWXTr3">
+                <source>label.section_background_muted</source>
+                <target>Cinzento-claro</target>
+            </trans-unit>
+            <trans-unit id="UcA_IiR">
+                <source>label.section_background_none</source>
+                <target>Nenhum (fundo da página)</target>
+            </trans-unit>
+            <trans-unit id="r82HE3G">
+                <source>label.section_background_primary</source>
+                <target>Cor principal</target>
+            </trans-unit>
+            <trans-unit id="yGOxphS">
+                <source>label.sign_in_required</source>
+                <target>Inicie sessão: os créditos são adicionados à sua conta.</target>
+            </trans-unit>
+            <trans-unit id="2nMDj1i">
+                <source>label.test_mode</source>
+                <target>Estes créditos estão em teste: nada é realmente vendido e os créditos não têm qualquer valor.</target>
+            </trans-unit>
+            <trans-unit id="zbz7WMY">
+                <source>label.transaction</source>
+                <target>Movimento de créditos</target>
+            </trans-unit>
+            <trans-unit id="DUTB.aO">
+                <source>label.transaction_amount</source>
+                <target>Créditos</target>
+            </trans-unit>
+            <trans-unit id="9OoXFl5">
+                <source>label.transaction_date</source>
+                <target>Data</target>
+            </trans-unit>
+            <trans-unit id="jHppU4c">
+                <source>label.transaction_description</source>
+                <target>Descrição</target>
+            </trans-unit>
+            <trans-unit id="2cv8RWm">
+                <source>label.transaction_purchase</source>
+                <target>{1}Compra de 1 crédito|]1,Inf[Compra de %count% créditos</target>
+            </trans-unit>
+            <trans-unit id="0GvSbBh">
+                <source>label.transaction_reference</source>
+                <target>Referência</target>
+            </trans-unit>
+            <trans-unit id="JN4dy8a">
+                <source>label.transaction_refund</source>
+                <target>{1}1 crédito retirado: encomenda reembolsada|]1,Inf[%count% créditos retirados: encomenda reembolsada</target>
+            </trans-unit>
+            <trans-unit id="JPsCOE1">
+                <source>label.transaction_user</source>
+                <target>Conta</target>
+            </trans-unit>
+            <trans-unit id="CL3j1Za">
+                <source>label.transactions</source>
+                <target>Movimentos de créditos</target>
+            </trans-unit>
+            <trans-unit id="Pw1sQio">
+                <source>label.transactions_all</source>
+                <target>Ver todo o histórico</target>
+            </trans-unit>
+            <trans-unit id="TCWL3G2">
+                <source>label.unit_price</source>
+                <target>ou seja, %price% por crédito</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

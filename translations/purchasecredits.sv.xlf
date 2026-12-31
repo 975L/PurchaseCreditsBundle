@@ -1,0 +1,379 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="sv" datatype="plaintext" original="purchasecredits.en.xlf">
+        <body>
+            <trans-unit id="SGjQJ6l">
+                <source>description.guided_project_purchasecredits_block</source>
+                <target>Placera blocket med paketen på en sida: det är där som besökarna ser och köper dem.</target>
+            </trans-unit>
+            <trans-unit id="E5ZDi8B">
+                <source>description.guided_project_purchasecredits_gift</source>
+                <target>Lägg till en rad för hand i ett kontos huvudbok: en gåva, en gest, en rättelse.</target>
+            </trans-unit>
+            <trans-unit id="owJnUNH">
+                <source>description.guided_project_purchasecredits_pack</source>
+                <target>Skapa paketet som besökarna kan köpa: ett antal krediter och ett pris.</target>
+            </trans-unit>
+            <trans-unit id="pYN8_ha">
+                <source>description.guided_step_purchasecredits_block_add</source>
+                <target>Lägg till ett block på sidan, där paketen ska visas.</target>
+            </trans-unit>
+            <trans-unit id="VW2FYkI">
+                <source>description.guided_step_purchasecredits_block_edit</source>
+                <target>Välj sidan som ska presentera paketen. Den markerade knappen hör till den första raden: klicka på knappen för din sida.</target>
+            </trans-unit>
+            <trans-unit id="Fpag5s8">
+                <source>description.guided_step_purchasecredits_block_kind</source>
+                <target>Välj Kreditpaket i listan över typer. De publicerade paketen visas av sig själva, i positionsordning.</target>
+            </trans-unit>
+            <trans-unit id="lZ8m2Ni">
+                <source>description.guided_step_purchasecredits_block_open</source>
+                <target>Blocket med paketen placeras på en sidas redigeringsskärm.</target>
+            </trans-unit>
+            <trans-unit id="VHYnK4N">
+                <source>description.guided_step_purchasecredits_block_save</source>
+                <target>Spara: paketen visas på sidan, vart och ett med sin köpknapp.</target>
+            </trans-unit>
+            <trans-unit id="VIvla8o">
+                <source>description.guided_step_purchasecredits_gift_amount</source>
+                <target>Positivt för att ge, negativt för att dra av.</target>
+            </trans-unit>
+            <trans-unit id="lnRnE4x">
+                <source>description.guided_step_purchasecredits_gift_description</source>
+                <target>Skälet, så som kontot kommer att läsa det i sin historik.</target>
+            </trans-unit>
+            <trans-unit id="5k3rqz1">
+                <source>description.guided_step_purchasecredits_gift_done</source>
+                <target>Spara. En rad går inte att ändra i efterhand: ett fel rättas med den omvända raden.</target>
+            </trans-unit>
+            <trans-unit id="kVmy8kU">
+                <source>description.guided_step_purchasecredits_gift_new</source>
+                <target>Klicka på knappen för att skapa.</target>
+            </trans-unit>
+            <trans-unit id="TS0rwyQ">
+                <source>description.guided_step_purchasecredits_gift_open</source>
+                <target>Huvudboken: varje kreditrörelse, konto för konto.</target>
+            </trans-unit>
+            <trans-unit id="4gpgxZm">
+                <source>description.guided_step_purchasecredits_gift_user</source>
+                <target>Kontot som får eller förlorar krediterna.</target>
+            </trans-unit>
+            <trans-unit id="rhKuF5V">
+                <source>description.guided_step_purchasecredits_pack_credits</source>
+                <target>Antalet krediter som paketet ger.</target>
+            </trans-unit>
+            <trans-unit id="t1cpZuZ">
+                <source>description.guided_step_purchasecredits_pack_done</source>
+                <target>Spara: paketet är till salu på varje sida som har blocket med paketen.</target>
+            </trans-unit>
+            <trans-unit id="JIu0UPJ">
+                <source>description.guided_step_purchasecredits_pack_new</source>
+                <target>Klicka på knappen för att skapa.</target>
+            </trans-unit>
+            <trans-unit id=".xeAG0e">
+                <source>description.guided_step_purchasecredits_pack_open</source>
+                <target>Den här listan innehåller kreditpaketen som erbjuds besökarna.</target>
+            </trans-unit>
+            <trans-unit id="7Lo38OR">
+                <source>description.guided_step_purchasecredits_pack_price</source>
+                <target>Priset som betalas för krediterna, inklusive moms.</target>
+            </trans-unit>
+            <trans-unit id="FIrLIhh">
+                <source>description.guided_step_purchasecredits_pack_published</source>
+                <target>Bocka för den för att paketet ska visas i blocket med paketen.</target>
+            </trans-unit>
+            <trans-unit id="apPBW22">
+                <source>flash.purchasecredits_test_mode_disabled</source>
+                <target>Krediterna är inte längre i testläge: bandet ovanför paketen är borta.</target>
+            </trans-unit>
+            <trans-unit id="pTzBwwU">
+                <source>flash.purchasecredits_test_mode_enabled</source>
+                <target>Krediterna är i testläge: ett band ovanför paketen varnar för att inget säljs på riktigt.</target>
+            </trans-unit>
+            <trans-unit id="67tP88.">
+                <source>help.transaction_amount</source>
+                <target>Positivt för att ge krediter, negativt för att dra av dem. En rad ändras aldrig: ett fel rättas med den omvända raden.</target>
+            </trans-unit>
+            <trans-unit id="Cw5ufCW">
+                <source>label.account_not_found</source>
+                <target>Kontot för beställningen finns inte längre: krediterna har ingenstans att ta vägen.</target>
+            </trans-unit>
+            <trans-unit id="PmT6SQr">
+                <source>label.anchor</source>
+                <target>Ankare</target>
+            </trans-unit>
+            <trans-unit id="ufovuez">
+                <source>label.anchor_help</source>
+                <target>Kort identifierare för att länka menyn till avsnittet (t.ex. "credits"). Tomt = tas från titeln.</target>
+            </trans-unit>
+            <trans-unit id="vYeCKAw">
+                <source>label.back_to_account</source>
+                <target>Tillbaka till mitt konto</target>
+            </trans-unit>
+            <trans-unit id="T8.rAB6">
+                <source>label.balance</source>
+                <target>]-Inf,0]Du har inga krediter kvar|{1}Du har 1 kredit|]1,Inf[Du har %count% krediter</target>
+            </trans-unit>
+            <trans-unit id="diEBoLH">
+                <source>label.block_content</source>
+                <target>Inledning</target>
+            </trans-unit>
+            <trans-unit id="uj2tosz">
+                <source>label.block_packs</source>
+                <target>Kreditpaket</target>
+            </trans-unit>
+            <trans-unit id="vwTRDK9">
+                <source>label.block_packs_description</source>
+                <target>Kreditpaketen som är till salu, med den inloggade besökarens saldo.</target>
+            </trans-unit>
+            <trans-unit id="t9d9.Qz">
+                <source>label.block_title</source>
+                <target>Titel</target>
+            </trans-unit>
+            <trans-unit id="MJfK172">
+                <source>label.buy</source>
+                <target>Köp</target>
+            </trans-unit>
+            <trans-unit id="u716djj">
+                <source>label.buy_credits</source>
+                <target>Köp krediter</target>
+            </trans-unit>
+            <trans-unit id="_.MKMcC">
+                <source>label.category_purchasecredits</source>
+                <target>Krediter</target>
+            </trans-unit>
+            <trans-unit id="efSspGE">
+                <source>label.credits</source>
+                <target>Krediter</target>
+            </trans-unit>
+            <trans-unit id="SEjSKCY">
+                <source>label.discount</source>
+                <target>−%discount% %</target>
+            </trans-unit>
+            <trans-unit id="nPbgd2u">
+                <source>label.guided_project_purchasecredits_block</source>
+                <target>Visa paketen på en sida</target>
+            </trans-unit>
+            <trans-unit id="0UCLfFW">
+                <source>label.guided_project_purchasecredits_gift</source>
+                <target>Ge eller dra av krediter</target>
+            </trans-unit>
+            <trans-unit id="LOJdWeu">
+                <source>label.guided_project_purchasecredits_pack</source>
+                <target>Sälj ett kreditpaket</target>
+            </trans-unit>
+            <trans-unit id="kVWB1HR">
+                <source>label.guided_step_purchasecredits_block_add</source>
+                <target>Lägg till ett block</target>
+            </trans-unit>
+            <trans-unit id="o0g4GLI">
+                <source>label.guided_step_purchasecredits_block_edit</source>
+                <target>Ändra en sida</target>
+            </trans-unit>
+            <trans-unit id="gCNd9Kn">
+                <source>label.guided_step_purchasecredits_block_kind</source>
+                <target>Välj Kreditpaket</target>
+            </trans-unit>
+            <trans-unit id="lz2ZwCv">
+                <source>label.guided_step_purchasecredits_block_open</source>
+                <target>Öppna sidorna</target>
+            </trans-unit>
+            <trans-unit id="WBhvvhZ">
+                <source>label.guided_step_purchasecredits_block_save</source>
+                <target>Spara</target>
+            </trans-unit>
+            <trans-unit id="q0sQHPP">
+                <source>label.guided_step_purchasecredits_gift_amount</source>
+                <target>Krediter</target>
+            </trans-unit>
+            <trans-unit id="cB7i6Tu">
+                <source>label.guided_step_purchasecredits_gift_description</source>
+                <target>Beskrivning</target>
+            </trans-unit>
+            <trans-unit id="bo7fUht">
+                <source>label.guided_step_purchasecredits_gift_done</source>
+                <target>Spara</target>
+            </trans-unit>
+            <trans-unit id="ed9SCs3">
+                <source>label.guided_step_purchasecredits_gift_new</source>
+                <target>Ny rad</target>
+            </trans-unit>
+            <trans-unit id="ZN7X0vf">
+                <source>label.guided_step_purchasecredits_gift_open</source>
+                <target>Transaktionerna</target>
+            </trans-unit>
+            <trans-unit id="J5gM9Fp">
+                <source>label.guided_step_purchasecredits_gift_user</source>
+                <target>Konto</target>
+            </trans-unit>
+            <trans-unit id="rXlF5Zs">
+                <source>label.guided_step_purchasecredits_pack_credits</source>
+                <target>Krediter</target>
+            </trans-unit>
+            <trans-unit id="JhNyF6q">
+                <source>label.guided_step_purchasecredits_pack_done</source>
+                <target>Spara</target>
+            </trans-unit>
+            <trans-unit id="9XHwIDb">
+                <source>label.guided_step_purchasecredits_pack_new</source>
+                <target>Nytt paket</target>
+            </trans-unit>
+            <trans-unit id="skv4oH_">
+                <source>label.guided_step_purchasecredits_pack_open</source>
+                <target>Paketen</target>
+            </trans-unit>
+            <trans-unit id="RYcX0JY">
+                <source>label.guided_step_purchasecredits_pack_price</source>
+                <target>Pris</target>
+            </trans-unit>
+            <trans-unit id="UtzNRfL">
+                <source>label.guided_step_purchasecredits_pack_published</source>
+                <target>Till salu</target>
+            </trans-unit>
+            <trans-unit id="8NW7Cas">
+                <source>label.info_packs</source>
+                <target>Kreditpaketen som besökarna kan köpa, och deras priser.</target>
+            </trans-unit>
+            <trans-unit id="UMtV5ro">
+                <source>label.info_transactions</source>
+                <target>Alla kreditrörelser, konto för konto: köp, gåvor och förbrukning.</target>
+            </trans-unit>
+            <trans-unit id="nfrb2xS">
+                <source>label.my_credits</source>
+                <target>Mina krediter</target>
+            </trans-unit>
+            <trans-unit id="J_Qb4yB">
+                <source>label.pack</source>
+                <target>Kreditpaket</target>
+            </trans-unit>
+            <trans-unit id="u9sqlFG">
+                <source>label.pack_credits</source>
+                <target>Krediter</target>
+            </trans-unit>
+            <trans-unit id="wSlwXd.">
+                <source>label.pack_position</source>
+                <target>Position</target>
+            </trans-unit>
+            <trans-unit id="I_nHMR9">
+                <source>label.pack_price</source>
+                <target>Pris</target>
+            </trans-unit>
+            <trans-unit id="U1W5bAc">
+                <source>label.pack_published</source>
+                <target>Till salu</target>
+            </trans-unit>
+            <trans-unit id="iCgDwAT">
+                <source>label.pack_title</source>
+                <target>{1}1 kredit|]1,Inf[%count% krediter</target>
+            </trans-unit>
+            <trans-unit id="mmHVtPO">
+                <source>label.pack_unavailable</source>
+                <target>Kreditpaketet säljs inte längre.</target>
+            </trans-unit>
+            <trans-unit id="92r2SN3">
+                <source>label.pack_vat</source>
+                <target>Moms (%)</target>
+            </trans-unit>
+            <trans-unit id="loOAxBg">
+                <source>label.packs</source>
+                <target>Kreditpaket</target>
+            </trans-unit>
+            <trans-unit id="gBPxkDe">
+                <source>label.page_next</source>
+                <target>Nästa</target>
+            </trans-unit>
+            <trans-unit id="xEixJVa">
+                <source>label.page_of</source>
+                <target>Sida %page% av %pages%</target>
+            </trans-unit>
+            <trans-unit id="R3d84x6">
+                <source>label.page_previous</source>
+                <target>Föregående</target>
+            </trans-unit>
+            <trans-unit id="5icF3x9">
+                <source>label.purchasecredits_test_mode_disable</source>
+                <target>Stäng av testläget för krediter</target>
+            </trans-unit>
+            <trans-unit id="PaltlE_">
+                <source>label.purchasecredits_test_mode_enable</source>
+                <target>Slå på testläget för krediter</target>
+            </trans-unit>
+            <trans-unit id="LqQIe5o">
+                <source>label.section_background</source>
+                <target>Avsnittets bakgrund</target>
+            </trans-unit>
+            <trans-unit id="S3aOJc1">
+                <source>label.section_background_dark</source>
+                <target>Mörk</target>
+            </trans-unit>
+            <trans-unit id="dG59CiC">
+                <source>label.section_background_help</source>
+                <target>Färgar avsnittet i full bredd – texterna, linjerna och knapparna i det inverteras automatiskt så att de går att läsa.</target>
+            </trans-unit>
+            <trans-unit id="gxWXTr3">
+                <source>label.section_background_muted</source>
+                <target>Ljusgrå</target>
+            </trans-unit>
+            <trans-unit id="UcA_IiR">
+                <source>label.section_background_none</source>
+                <target>Ingen (sidans bakgrund)</target>
+            </trans-unit>
+            <trans-unit id="r82HE3G">
+                <source>label.section_background_primary</source>
+                <target>Huvudfärg</target>
+            </trans-unit>
+            <trans-unit id="yGOxphS">
+                <source>label.sign_in_required</source>
+                <target>Logga in: krediterna läggs till på ditt konto.</target>
+            </trans-unit>
+            <trans-unit id="2nMDj1i">
+                <source>label.test_mode</source>
+                <target>Krediterna är i testläge: inget säljs på riktigt, och krediterna har inget värde.</target>
+            </trans-unit>
+            <trans-unit id="zbz7WMY">
+                <source>label.transaction</source>
+                <target>Kreditrörelse</target>
+            </trans-unit>
+            <trans-unit id="DUTB.aO">
+                <source>label.transaction_amount</source>
+                <target>Krediter</target>
+            </trans-unit>
+            <trans-unit id="9OoXFl5">
+                <source>label.transaction_date</source>
+                <target>Datum</target>
+            </trans-unit>
+            <trans-unit id="jHppU4c">
+                <source>label.transaction_description</source>
+                <target>Beskrivning</target>
+            </trans-unit>
+            <trans-unit id="2cv8RWm">
+                <source>label.transaction_purchase</source>
+                <target>{1}Köp av 1 kredit|]1,Inf[Köp av %count% krediter</target>
+            </trans-unit>
+            <trans-unit id="0GvSbBh">
+                <source>label.transaction_reference</source>
+                <target>Referens</target>
+            </trans-unit>
+            <trans-unit id="JN4dy8a">
+                <source>label.transaction_refund</source>
+                <target>{1}1 kredit återtagen: återbetald beställning|]1,Inf[%count% krediter återtagna: återbetald beställning</target>
+            </trans-unit>
+            <trans-unit id="JPsCOE1">
+                <source>label.transaction_user</source>
+                <target>Konto</target>
+            </trans-unit>
+            <trans-unit id="CL3j1Za">
+                <source>label.transactions</source>
+                <target>Kreditrörelser</target>
+            </trans-unit>
+            <trans-unit id="Pw1sQio">
+                <source>label.transactions_all</source>
+                <target>Visa hela historiken</target>
+            </trans-unit>
+            <trans-unit id="TCWL3G2">
+                <source>label.unit_price</source>
+                <target>dvs. %price% per kredit</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

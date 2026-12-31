@@ -21,7 +21,7 @@ class BalancePluralTest extends TestCase
     // Each locale against a negative, a zero, a single and a plural balance
     public static function balances(): iterable
     {
-        foreach (['en', 'fr', 'es'] as $locale) {
+        foreach (['en', 'fr', 'es', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi'] as $locale) {
             foreach ([-3, 0, 1, 5] as $count) {
                 yield $locale . ' ' . $count => [$locale, $count];
             }

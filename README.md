@@ -78,7 +78,7 @@ Add PurchaseCreditsBundle on top of the shared [CoreBundle](https://github.com/9
 - The member's balance on their account page (ConfigBundle's `/account`, through `AccountSectionProviderInterface`), with its latest movements, the whole ledger at `/account/credits` a page at a time, and a button to the page where the site shows the packs (UiBundle's `block_page_url()`, SiteBundle finding the page carrying the `purchasecredits_packs` block)
 - Two back-office screens contributed to the EasyAdmin dashboard (`MenuProviderInterface`): the packs, and the ledger, which only ever adds lines
 - Guided projects (`GuidedProjectProviderInterface`): putting a pack on sale, giving or taking credits by hand, and — when SiteBundle is registered — placing the packs block on a page
-- Its own `purchasecredits` translation catalogue, in English, French and Spanish
+- Its own `purchasecredits` translation catalogue, in English, French, Spanish, Italian, German, Portuguese, Dutch, Swedish, Norwegian and Finnish
 - A test mode, `purchasecredits-test-mode`, switched from a dashboard tile (`ShortcutProviderInterface`): a banner above the packs says nothing is really sold
 - A demo dataset (UiBundle's `DemoFixtureProviderInterface`): three packs on sale, and no ledger — its lines name accounts, which are the site's own
 - Read-only tools for AI agents on the site's MCP endpoint — see [MCP tools](#mcp-tools)
@@ -176,7 +176,7 @@ The block is never cached: the balance shown next to the packs belongs to whoeve
 
 ## Translations
 
-The bundle ships `translations/purchasecredits.{en,fr,es}.xlf` and resolves every label in its own **`purchasecredits`** domain — the spoken narrations of its guided projects in **`purchasecredits_narration`** — including the anchor and background fields UiBundle's traits add to the block's form. The one word it borrows — the "added!" confirmation of the basket — is PaymentBundle's.
+The bundle ships `translations/purchasecredits.<locale>.xlf` and resolves every label in its own **`purchasecredits`** domain — the spoken narrations of its guided projects in **`purchasecredits_narration`**, in English, French and Spanish — including the anchor and background fields UiBundle's traits add to the block's form. The one word it borrows — the "added!" confirmation of the basket — is PaymentBundle's.
 
 A pack carries no free text to translate: its title, "%count% credits", comes from the catalogue, in the reader's language. A ledger line's description is written in the language of the basket it answers to.
 

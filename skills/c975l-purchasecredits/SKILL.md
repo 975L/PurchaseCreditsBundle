@@ -62,7 +62,7 @@ From the console, `php bin/console c975l:purchasecredits:grant <email> <credits>
 
 ## Terms of sales
 
-`templates/legal/terms-of-sales.{fr,en,es}.html.twig` hold the credits section (`data-legal-id="credits"`) that UiBundle's `france/terms-of-sales` model includes after "payment" when this bundle is installed. The include is `ignore missing`: keep the file names exact, a renamed file silently drops the section.
+`templates/legal/terms-of-sales.<locale>.html.twig` hold the credits section (`data-legal-id="credits"`) that UiBundle's `france/terms-of-sales` model includes after "payment" when this bundle is installed. The include is `ignore missing`: keep the file names exact, a renamed file silently drops the section.
 
 ## Front
 
