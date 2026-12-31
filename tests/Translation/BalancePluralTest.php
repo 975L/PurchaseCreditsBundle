@@ -18,11 +18,11 @@ use Symfony\Component\Translation\Translator;
 // The balance sentence covers every balance, a negative one included (a manual ledger line can take a user below zero)
 class BalancePluralTest extends TestCase
 {
-    // Each locale against a negative, a zero, a single and a plural balance
+    // Each locale against a negative, a zero, a single and two plural balances
     public static function balances(): iterable
     {
-        foreach (['en', 'fr', 'es', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi'] as $locale) {
-            foreach ([-3, 0, 1, 5] as $count) {
+        foreach (['en', 'fr', 'es', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi', 'da', 'pl'] as $locale) {
+            foreach ([-3, 0, 1, 2, 5] as $count) {
                 yield $locale . ' ' . $count => [$locale, $count];
             }
         }
@@ -31,13 +31,38 @@ class BalancePluralTest extends TestCase
     #[DataProvider('balances')]
     public function testEveryBalanceHasASentence(string $locale, int $count): void
     {
+        $sentence = $this->translate('label.balance', $locale, $count);
+
+        $this->assertNotSame('label.balance', $sentence);
+        $this->assertStringNotContainsString('|', $sentence);
+    }
+
+    // Polish has a form of its own for 2 to 4 and 22 to 24, which a plain singular and plural would miss
+    public static function polishForms(): iterable
+    {
+        yield 'balance of 1' => ['label.balance', 1, 'Masz 1 kredyt'];
+        yield 'balance of 2' => ['label.balance', 2, 'Masz 2 kredyty'];
+        yield 'balance of 5' => ['label.balance', 5, 'Masz 5 kredytów'];
+        yield 'balance of 12' => ['label.balance', 12, 'Masz 12 kredytów'];
+        yield 'balance of 22' => ['label.balance', 22, 'Masz 22 kredyty'];
+        yield 'pack of 1' => ['label.pack_title', 1, '1 kredyt'];
+        yield 'pack of 3' => ['label.pack_title', 3, '3 kredyty'];
+        yield 'pack of 10' => ['label.pack_title', 10, '10 kredytów'];
+    }
+
+    #[DataProvider('polishForms')]
+    public function testPolishPicksTheFormOfTheCount(string $key, int $count, string $expected): void
+    {
+        $this->assertSame($expected, $this->translate($key, 'pl', $count));
+    }
+
+    // The sentence the shipped catalogue gives for a count
+    private function translate(string $key, string $locale, int $count): string
+    {
         $translator = new Translator($locale);
         $translator->addLoader('xliff', new XliffFileLoader());
         $translator->addResource('xliff', \dirname(__DIR__, 2) . '/translations/purchasecredits.' . $locale . '.xlf', $locale, 'purchasecredits');
 
-        $sentence = $translator->trans('label.balance', ['%count%' => $count], 'purchasecredits');
-
-        $this->assertNotSame('label.balance', $sentence);
-        $this->assertStringNotContainsString('|', $sentence);
+        return $translator->trans($key, ['%count%' => $count], 'purchasecredits');
     }
 }

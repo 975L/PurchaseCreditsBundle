@@ -78,7 +78,7 @@ Add PurchaseCreditsBundle on top of the shared [CoreBundle](https://github.com/9
 - The member's balance on their account page (ConfigBundle's `/account`, through `AccountSectionProviderInterface`), with its latest movements, the whole ledger at `/account/credits` a page at a time, and a button to the page where the site shows the packs (UiBundle's `block_page_url()`, SiteBundle finding the page carrying the `purchasecredits_packs` block)
 - Two back-office screens contributed to the EasyAdmin dashboard (`MenuProviderInterface`): the packs, and the ledger, which only ever adds lines
 - Guided projects (`GuidedProjectProviderInterface`): putting a pack on sale, giving or taking credits by hand, and — when SiteBundle is registered — placing the packs block on a page
-- Its own `purchasecredits` translation catalogue, in English, French, Spanish, Italian, German, Portuguese, Dutch, Swedish, Norwegian and Finnish
+- Its own `purchasecredits` translation catalogue, in English, French, Spanish, Italian, German, Portuguese, Dutch, Swedish, Norwegian, Finnish, Danish and Polish
 - A test mode, `purchasecredits-test-mode`, switched from a dashboard tile (`ShortcutProviderInterface`): a banner above the packs says nothing is really sold
 - A demo dataset (UiBundle's `DemoFixtureProviderInterface`): three packs on sale, and no ledger — its lines name accounts, which are the site's own
 - Read-only tools for AI agents on the site's MCP endpoint — see [MCP tools](#mcp-tools)

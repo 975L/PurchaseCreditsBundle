@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="da" datatype="plaintext" original="site_config.en.xlf">
+        <body>
+            <trans-unit id="NzTnad6">
+                <source>description.purchasecredits_test_mode</source>
+                <target>Sæt til true for at oplyse hver besøgende over pakkerne om, at kreditterne er i test: intet bliver reelt solgt, og kreditterne har ingen værdi</target>
+            </trans-unit>
+            <trans-unit id="RDdteQR">
+                <source>label.purchasecredits_test_mode</source>
+                <target>Testtilstand for kreditter</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

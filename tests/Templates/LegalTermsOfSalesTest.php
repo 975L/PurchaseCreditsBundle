@@ -17,7 +17,7 @@ class LegalTermsOfSalesTest extends TestCase
 {
     public function testEachLocaleShipsTheCreditsSection(): void
     {
-        foreach (['fr', 'en', 'es', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi'] as $locale) {
+        foreach (['fr', 'en', 'es', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi', 'da', 'pl'] as $locale) {
             $path = \dirname(__DIR__, 2) . '/templates/legal/terms-of-sales.' . $locale . '.html.twig';
             $this->assertFileExists($path);
 

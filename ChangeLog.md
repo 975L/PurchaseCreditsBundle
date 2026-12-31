@@ -1,5 +1,13 @@
 # Changelog
 
+## v5.10.0
+
+Interface in Danish and Polish
+
+- Interface in Danish and Polish, the spoken narrations staying in English, French and Spanish (31/12/2026)
+- Credits section of the terms of sales: in the same languages (31/12/2026)
+- Requires `c975l/payment-bundle` ^6.46.0 for its "added!" confirmation in the same languages (31/12/2026)
+
 ## v5.9.0
 
 Interface in seven more languages
