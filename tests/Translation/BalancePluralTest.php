@@ -21,7 +21,7 @@ class BalancePluralTest extends TestCase
     // Each locale against a negative, a zero, a single and two plural balances
     public static function balances(): iterable
     {
-        foreach (['en', 'fr', 'es', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi', 'da', 'pl'] as $locale) {
+        foreach (['en', 'fr', 'es', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi', 'da', 'pl', 'el', 'cs', 'hu', 'ro', 'sk', 'bg', 'hr', 'sl', 'et', 'lv', 'lt', 'is'] as $locale) {
             foreach ([-3, 0, 1, 2, 5] as $count) {
                 yield $locale . ' ' . $count => [$locale, $count];
             }
@@ -54,6 +54,31 @@ class BalancePluralTest extends TestCase
     public function testPolishPicksTheFormOfTheCount(string $key, int $count, string $expected): void
     {
         $this->assertSame($expected, $this->translate($key, 'pl', $count));
+    }
+
+    // The other locales with more than two forms, each against the counts that switch from one form to the next
+    public static function packForms(): iterable
+    {
+        $forms = [
+            'cs' => [1 => '1 kredit', 2 => '2 kredity', 5 => '5 kreditů', 22 => '22 kreditů'],
+            'sk' => [1 => '1 kredit', 2 => '2 kredity', 5 => '5 kreditov', 22 => '22 kreditov'],
+            'ro' => [1 => '1 credit', 2 => '2 credite', 19 => '19 credite', 20 => '20 de credite', 101 => '101 credite'],
+            'hr' => [1 => '1 kredit', 2 => '2 kredita', 5 => '5 kredita', 21 => '21 kredit'],
+            'sl' => [1 => '1 kredit', 2 => '2 kredita', 3 => '3 krediti', 5 => '5 kreditov', 101 => '101 kredit'],
+            'lv' => [1 => '1 kredīts', 2 => '2 kredīti', 21 => '21 kredīts'],
+            'lt' => [1 => '1 kreditas', 2 => '2 kreditai', 10 => '10 kreditų', 21 => '21 kreditas'],
+        ];
+        foreach ($forms as $locale => $counts) {
+            foreach ($counts as $count => $expected) {
+                yield $locale . ' ' . $count => [$locale, $count, $expected];
+            }
+        }
+    }
+
+    #[DataProvider('packForms')]
+    public function testEachLocalePicksTheFormOfTheCount(string $locale, int $count, string $expected): void
+    {
+        $this->assertSame($expected, $this->translate('label.pack_title', $locale, $count));
     }
 
     // The sentence the shipped catalogue gives for a count

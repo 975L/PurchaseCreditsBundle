@@ -1,5 +1,13 @@
 # Changelog
 
+## v5.11.0
+
+Interface in twelve more languages
+
+- Interface in Greek, Romanian, Czech, Slovak, Hungarian, Bulgarian, Croatian, Slovenian, Estonian, Latvian, Lithuanian and Icelandic, the spoken narrations staying in English, French and Spanish (01/01/2027)
+- Credits section of the terms of sales: in the same languages (01/01/2027)
+- Requires `c975l/payment-bundle` ^6.47.0 for its "added!" confirmation in the same languages (01/01/2027)
+
 ## v5.10.1
 
 CI actions up to date

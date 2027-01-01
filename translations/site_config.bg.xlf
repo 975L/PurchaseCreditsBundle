@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="bg" datatype="plaintext" original="site_config.en.xlf">
+        <body>
+            <trans-unit id="NzTnad6">
+                <source>description.purchasecredits_test_mode</source>
+                <target>Задайте true, за да предупредите всеки посетител, над пакетите, че кредитите са в тестов режим: нищо не се продава наистина и кредитите нямат никаква стойност</target>
+            </trans-unit>
+            <trans-unit id="RDdteQR">
+                <source>label.purchasecredits_test_mode</source>
+                <target>Тестов режим на кредитите</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

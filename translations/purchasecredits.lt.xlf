@@ -1,0 +1,379 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="lt" datatype="plaintext" original="purchasecredits.en.xlf">
+        <body>
+            <trans-unit id="SGjQJ6l">
+                <source>description.guided_project_purchasecredits_block</source>
+                <target>Įdėkite rinkinių bloką į puslapį: ten lankytojai juos mato ir perka.</target>
+            </trans-unit>
+            <trans-unit id="E5ZDi8B">
+                <source>description.guided_project_purchasecredits_gift</source>
+                <target>Rankiniu būdu pridėkite eilutę į paskyros kreditų žurnalą: dovaną, geranorišką gestą, pataisymą.</target>
+            </trans-unit>
+            <trans-unit id="owJnUNH">
+                <source>description.guided_project_purchasecredits_pack</source>
+                <target>Sukurkite rinkinį, kurį lankytojai galės pirkti: kreditų skaičius ir kaina.</target>
+            </trans-unit>
+            <trans-unit id="pYN8_ha">
+                <source>description.guided_step_purchasecredits_block_add</source>
+                <target>Pridėkite į puslapį bloką toje vietoje, kur turi būti rodomi rinkiniai.</target>
+            </trans-unit>
+            <trans-unit id="VW2FYkI">
+                <source>description.guided_step_purchasecredits_block_edit</source>
+                <target>Pasirinkite puslapį, kuriame bus pristatomi rinkiniai. Paryškintas pirmosios eilutės mygtukas: spustelėkite tą, kuris yra prie jūsų puslapio.</target>
+            </trans-unit>
+            <trans-unit id="Fpag5s8">
+                <source>description.guided_step_purchasecredits_block_kind</source>
+                <target>Tipų sąraše pasirinkite „Kreditų rinkiniai“. Paskelbti rinkiniai jame atsiranda patys, pagal savo poziciją.</target>
+            </trans-unit>
+            <trans-unit id="lZ8m2Ni">
+                <source>description.guided_step_purchasecredits_block_open</source>
+                <target>Rinkinių blokas įdedamas puslapio redagavimo ekrane.</target>
+            </trans-unit>
+            <trans-unit id="VHYnK4N">
+                <source>description.guided_step_purchasecredits_block_save</source>
+                <target>Išsaugokite: rinkiniai atsiras puslapyje, kiekvienas su savo pirkimo mygtuku.</target>
+            </trans-unit>
+            <trans-unit id="VIvla8o">
+                <source>description.guided_step_purchasecredits_gift_amount</source>
+                <target>Teigiamas skaičius – dovanoti, neigiamas – atimti.</target>
+            </trans-unit>
+            <trans-unit id="lnRnE4x">
+                <source>description.guided_step_purchasecredits_gift_description</source>
+                <target>Priežastis, kokią paskyros savininkas perskaitys savo istorijoje.</target>
+            </trans-unit>
+            <trans-unit id="5k3rqz1">
+                <source>description.guided_step_purchasecredits_gift_done</source>
+                <target>Išsaugokite. Eilutė nebekeičiama: klaida taisoma priešinga eilute.</target>
+            </trans-unit>
+            <trans-unit id="kVmy8kU">
+                <source>description.guided_step_purchasecredits_gift_new</source>
+                <target>Spustelėkite kūrimo mygtuką.</target>
+            </trans-unit>
+            <trans-unit id="TS0rwyQ">
+                <source>description.guided_step_purchasecredits_gift_open</source>
+                <target>Kreditų žurnalas: kiekviena kreditų operacija, paskyra po paskyros.</target>
+            </trans-unit>
+            <trans-unit id="4gpgxZm">
+                <source>description.guided_step_purchasecredits_gift_user</source>
+                <target>Paskyra, kuri gauna arba praranda kreditus.</target>
+            </trans-unit>
+            <trans-unit id="rhKuF5V">
+                <source>description.guided_step_purchasecredits_pack_credits</source>
+                <target>Kiek kreditų suteikia rinkinys.</target>
+            </trans-unit>
+            <trans-unit id="t1cpZuZ">
+                <source>description.guided_step_purchasecredits_pack_done</source>
+                <target>Išsaugokite: rinkinys parduodamas kiekviename puslapyje, kuriame yra rinkinių blokas.</target>
+            </trans-unit>
+            <trans-unit id="JIu0UPJ">
+                <source>description.guided_step_purchasecredits_pack_new</source>
+                <target>Spustelėkite kūrimo mygtuką.</target>
+            </trans-unit>
+            <trans-unit id=".xeAG0e">
+                <source>description.guided_step_purchasecredits_pack_open</source>
+                <target>Šiame sąraše yra lankytojams siūlomi kreditų rinkiniai.</target>
+            </trans-unit>
+            <trans-unit id="7Lo38OR">
+                <source>description.guided_step_purchasecredits_pack_price</source>
+                <target>Už šiuos kreditus mokama kaina, su PVM.</target>
+            </trans-unit>
+            <trans-unit id="FIrLIhh">
+                <source>description.guided_step_purchasecredits_pack_published</source>
+                <target>Pažymėkite, kad rinkinys būtų rodomas rinkinių bloke.</target>
+            </trans-unit>
+            <trans-unit id="apPBW22">
+                <source>flash.purchasecredits_test_mode_disabled</source>
+                <target>Kreditų bandomasis režimas išjungtas: juostos virš rinkinių nebėra.</target>
+            </trans-unit>
+            <trans-unit id="pTzBwwU">
+                <source>flash.purchasecredits_test_mode_enabled</source>
+                <target>Kreditams įjungtas bandomasis režimas: juosta virš rinkinių įspėja, kad iš tikrųjų niekas neparduodama.</target>
+            </trans-unit>
+            <trans-unit id="67tP88.">
+                <source>help.transaction_amount</source>
+                <target>Teigiamas skaičius – dovanoti kreditų, neigiamas – jų atimti. Eilutė niekada nekeičiama: klaida taisoma priešinga eilute.</target>
+            </trans-unit>
+            <trans-unit id="Cw5ufCW">
+                <source>label.account_not_found</source>
+                <target>Šio užsakymo paskyros nebėra: kreditų nėra kam priskirti.</target>
+            </trans-unit>
+            <trans-unit id="PmT6SQr">
+                <source>label.anchor</source>
+                <target>Inkaras</target>
+            </trans-unit>
+            <trans-unit id="ufovuez">
+                <source>label.anchor_help</source>
+                <target>Trumpas identifikatorius, kuriuo meniu susiejamas su šia sekcija (pvz., "credits"). Tuščia = sudaromas iš antraštės.</target>
+            </trans-unit>
+            <trans-unit id="vYeCKAw">
+                <source>label.back_to_account</source>
+                <target>Grįžti į mano paskyrą</target>
+            </trans-unit>
+            <trans-unit id="T8.rAB6">
+                <source>label.balance</source>
+                <target>]-Inf,0]Kreditų nebeturite|Turite %count% kreditą|Turite %count% kreditus|Turite %count% kreditų</target>
+            </trans-unit>
+            <trans-unit id="diEBoLH">
+                <source>label.block_content</source>
+                <target>Įžanga</target>
+            </trans-unit>
+            <trans-unit id="uj2tosz">
+                <source>label.block_packs</source>
+                <target>Kreditų rinkiniai</target>
+            </trans-unit>
+            <trans-unit id="vwTRDK9">
+                <source>label.block_packs_description</source>
+                <target>Parduodami kreditų rinkiniai ir prisijungusio lankytojo likutis.</target>
+            </trans-unit>
+            <trans-unit id="t9d9.Qz">
+                <source>label.block_title</source>
+                <target>Pavadinimas</target>
+            </trans-unit>
+            <trans-unit id="MJfK172">
+                <source>label.buy</source>
+                <target>Pirkti</target>
+            </trans-unit>
+            <trans-unit id="u716djj">
+                <source>label.buy_credits</source>
+                <target>Pirkti kreditų</target>
+            </trans-unit>
+            <trans-unit id="_.MKMcC">
+                <source>label.category_purchasecredits</source>
+                <target>Kreditai</target>
+            </trans-unit>
+            <trans-unit id="efSspGE">
+                <source>label.credits</source>
+                <target>Kreditai</target>
+            </trans-unit>
+            <trans-unit id="SEjSKCY">
+                <source>label.discount</source>
+                <target>−%discount% %</target>
+            </trans-unit>
+            <trans-unit id="nPbgd2u">
+                <source>label.guided_project_purchasecredits_block</source>
+                <target>Rodyti rinkinius puslapyje</target>
+            </trans-unit>
+            <trans-unit id="0UCLfFW">
+                <source>label.guided_project_purchasecredits_gift</source>
+                <target>Dovanoti arba atimti kreditų</target>
+            </trans-unit>
+            <trans-unit id="LOJdWeu">
+                <source>label.guided_project_purchasecredits_pack</source>
+                <target>Pateikti kreditų rinkinį pardavimui</target>
+            </trans-unit>
+            <trans-unit id="kVWB1HR">
+                <source>label.guided_step_purchasecredits_block_add</source>
+                <target>Pridėti bloką</target>
+            </trans-unit>
+            <trans-unit id="o0g4GLI">
+                <source>label.guided_step_purchasecredits_block_edit</source>
+                <target>Redaguoti puslapį</target>
+            </trans-unit>
+            <trans-unit id="gCNd9Kn">
+                <source>label.guided_step_purchasecredits_block_kind</source>
+                <target>Pasirinkti „Kreditų rinkiniai“</target>
+            </trans-unit>
+            <trans-unit id="lz2ZwCv">
+                <source>label.guided_step_purchasecredits_block_open</source>
+                <target>Atverti puslapius</target>
+            </trans-unit>
+            <trans-unit id="WBhvvhZ">
+                <source>label.guided_step_purchasecredits_block_save</source>
+                <target>Išsaugoti</target>
+            </trans-unit>
+            <trans-unit id="q0sQHPP">
+                <source>label.guided_step_purchasecredits_gift_amount</source>
+                <target>Kreditai</target>
+            </trans-unit>
+            <trans-unit id="cB7i6Tu">
+                <source>label.guided_step_purchasecredits_gift_description</source>
+                <target>Aprašymas</target>
+            </trans-unit>
+            <trans-unit id="bo7fUht">
+                <source>label.guided_step_purchasecredits_gift_done</source>
+                <target>Išsaugoti</target>
+            </trans-unit>
+            <trans-unit id="ed9SCs3">
+                <source>label.guided_step_purchasecredits_gift_new</source>
+                <target>Nauja eilutė</target>
+            </trans-unit>
+            <trans-unit id="ZN7X0vf">
+                <source>label.guided_step_purchasecredits_gift_open</source>
+                <target>Operacijos</target>
+            </trans-unit>
+            <trans-unit id="J5gM9Fp">
+                <source>label.guided_step_purchasecredits_gift_user</source>
+                <target>Paskyra</target>
+            </trans-unit>
+            <trans-unit id="rXlF5Zs">
+                <source>label.guided_step_purchasecredits_pack_credits</source>
+                <target>Kreditai</target>
+            </trans-unit>
+            <trans-unit id="JhNyF6q">
+                <source>label.guided_step_purchasecredits_pack_done</source>
+                <target>Išsaugoti</target>
+            </trans-unit>
+            <trans-unit id="9XHwIDb">
+                <source>label.guided_step_purchasecredits_pack_new</source>
+                <target>Naujas rinkinys</target>
+            </trans-unit>
+            <trans-unit id="skv4oH_">
+                <source>label.guided_step_purchasecredits_pack_open</source>
+                <target>Rinkiniai</target>
+            </trans-unit>
+            <trans-unit id="RYcX0JY">
+                <source>label.guided_step_purchasecredits_pack_price</source>
+                <target>Kaina</target>
+            </trans-unit>
+            <trans-unit id="UtzNRfL">
+                <source>label.guided_step_purchasecredits_pack_published</source>
+                <target>Parduodama</target>
+            </trans-unit>
+            <trans-unit id="8NW7Cas">
+                <source>label.info_packs</source>
+                <target>Kreditų rinkiniai, kuriuos gali pirkti lankytojai, ir jų kainos.</target>
+            </trans-unit>
+            <trans-unit id="UMtV5ro">
+                <source>label.info_transactions</source>
+                <target>Visos kreditų operacijos, paskyra po paskyros: pirkimai, dovanos ir išlaidos.</target>
+            </trans-unit>
+            <trans-unit id="nfrb2xS">
+                <source>label.my_credits</source>
+                <target>Mano kreditai</target>
+            </trans-unit>
+            <trans-unit id="J_Qb4yB">
+                <source>label.pack</source>
+                <target>Kreditų rinkinys</target>
+            </trans-unit>
+            <trans-unit id="u9sqlFG">
+                <source>label.pack_credits</source>
+                <target>Kreditai</target>
+            </trans-unit>
+            <trans-unit id="wSlwXd.">
+                <source>label.pack_position</source>
+                <target>Pozicija</target>
+            </trans-unit>
+            <trans-unit id="I_nHMR9">
+                <source>label.pack_price</source>
+                <target>Kaina</target>
+            </trans-unit>
+            <trans-unit id="U1W5bAc">
+                <source>label.pack_published</source>
+                <target>Parduodama</target>
+            </trans-unit>
+            <trans-unit id="iCgDwAT">
+                <source>label.pack_title</source>
+                <target>%count% kreditas|%count% kreditai|%count% kreditų</target>
+            </trans-unit>
+            <trans-unit id="mmHVtPO">
+                <source>label.pack_unavailable</source>
+                <target>Šis kreditų rinkinys nebeparduodamas.</target>
+            </trans-unit>
+            <trans-unit id="92r2SN3">
+                <source>label.pack_vat</source>
+                <target>PVM (%)</target>
+            </trans-unit>
+            <trans-unit id="loOAxBg">
+                <source>label.packs</source>
+                <target>Kreditų rinkiniai</target>
+            </trans-unit>
+            <trans-unit id="gBPxkDe">
+                <source>label.page_next</source>
+                <target>Toliau</target>
+            </trans-unit>
+            <trans-unit id="xEixJVa">
+                <source>label.page_of</source>
+                <target>Puslapis %page% iš %pages%</target>
+            </trans-unit>
+            <trans-unit id="R3d84x6">
+                <source>label.page_previous</source>
+                <target>Atgal</target>
+            </trans-unit>
+            <trans-unit id="5icF3x9">
+                <source>label.purchasecredits_test_mode_disable</source>
+                <target>Išjungti kreditų bandomąjį režimą</target>
+            </trans-unit>
+            <trans-unit id="PaltlE_">
+                <source>label.purchasecredits_test_mode_enable</source>
+                <target>Įjungti kreditų bandomąjį režimą</target>
+            </trans-unit>
+            <trans-unit id="LqQIe5o">
+                <source>label.section_background</source>
+                <target>Sekcijos fonas</target>
+            </trans-unit>
+            <trans-unit id="S3aOJc1">
+                <source>label.section_background_dark</source>
+                <target>Tamsus</target>
+            </trans-unit>
+            <trans-unit id="dG59CiC">
+                <source>label.section_background_help</source>
+                <target>Nuspalvina sekciją vientisa spalva per visą plotį – jos tekstų, skiriamųjų linijų ir mygtukų spalvos automatiškai apverčiamos, kad viskas liktų įskaitoma.</target>
+            </trans-unit>
+            <trans-unit id="gxWXTr3">
+                <source>label.section_background_muted</source>
+                <target>Šviesiai pilkas</target>
+            </trans-unit>
+            <trans-unit id="UcA_IiR">
+                <source>label.section_background_none</source>
+                <target>Nėra (puslapio fonas)</target>
+            </trans-unit>
+            <trans-unit id="r82HE3G">
+                <source>label.section_background_primary</source>
+                <target>Pagrindinė spalva</target>
+            </trans-unit>
+            <trans-unit id="yGOxphS">
+                <source>label.sign_in_required</source>
+                <target>Prisijunkite: kreditai pridedami prie jūsų paskyros.</target>
+            </trans-unit>
+            <trans-unit id="2nMDj1i">
+                <source>label.test_mode</source>
+                <target>Šie kreditai yra bandomieji: iš tikrųjų niekas neparduodama, o kreditai neturi jokios vertės.</target>
+            </trans-unit>
+            <trans-unit id="zbz7WMY">
+                <source>label.transaction</source>
+                <target>Kreditų operacija</target>
+            </trans-unit>
+            <trans-unit id="DUTB.aO">
+                <source>label.transaction_amount</source>
+                <target>Kreditai</target>
+            </trans-unit>
+            <trans-unit id="9OoXFl5">
+                <source>label.transaction_date</source>
+                <target>Data</target>
+            </trans-unit>
+            <trans-unit id="jHppU4c">
+                <source>label.transaction_description</source>
+                <target>Aprašymas</target>
+            </trans-unit>
+            <trans-unit id="2cv8RWm">
+                <source>label.transaction_purchase</source>
+                <target>%count% kredito pirkimas|%count% kreditų pirkimas|%count% kreditų pirkimas</target>
+            </trans-unit>
+            <trans-unit id="0GvSbBh">
+                <source>label.transaction_reference</source>
+                <target>Nuorodos numeris</target>
+            </trans-unit>
+            <trans-unit id="JN4dy8a">
+                <source>label.transaction_refund</source>
+                <target>%count% kreditas atimtas: pinigai už užsakymą grąžinti|%count% kreditai atimti: pinigai už užsakymą grąžinti|%count% kreditų atimta: pinigai už užsakymą grąžinti</target>
+            </trans-unit>
+            <trans-unit id="JPsCOE1">
+                <source>label.transaction_user</source>
+                <target>Paskyra</target>
+            </trans-unit>
+            <trans-unit id="CL3j1Za">
+                <source>label.transactions</source>
+                <target>Kreditų operacijos</target>
+            </trans-unit>
+            <trans-unit id="Pw1sQio">
+                <source>label.transactions_all</source>
+                <target>Žiūrėti visą istoriją</target>
+            </trans-unit>
+            <trans-unit id="TCWL3G2">
+                <source>label.unit_price</source>
+                <target>%price% už kreditą</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="lt" datatype="plaintext" original="site_config.en.xlf">
+        <body>
+            <trans-unit id="NzTnad6">
+                <source>description.purchasecredits_test_mode</source>
+                <target>Nustatykite true, jei norite kiekvieną lankytoją virš rinkinių įspėti, kad kreditai yra bandomieji: iš tikrųjų niekas neparduodama, o kreditai neturi jokios vertės</target>
+            </trans-unit>
+            <trans-unit id="RDdteQR">
+                <source>label.purchasecredits_test_mode</source>
+                <target>Kreditų bandomasis režimas</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

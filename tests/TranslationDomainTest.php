@@ -15,7 +15,7 @@ use PHPUnit\Framework\TestCase;
 // All key names exist in every locale, including UiBundle trait fields looked up in this bundle's domain
 class TranslationDomainTest extends TestCase
 {
-    private const array LOCALES = ['en', 'fr', 'es', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi', 'da', 'pl'];
+    private const array LOCALES = ['en', 'fr', 'es', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi', 'da', 'pl', 'el', 'cs', 'hu', 'ro', 'sk', 'bg', 'hr', 'sl', 'et', 'lv', 'lt', 'is'];
 
     // "payment" is this bundle's own dependency and stays legitimate; the other satellites may simply not be installed
     private const array FOREIGN_DOMAINS = ['shop', 'book', 'gallery', 'social', 'crowdfunding', 'site'];
